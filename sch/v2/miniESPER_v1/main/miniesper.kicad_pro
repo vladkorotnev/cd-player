@@ -522,7 +522,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "/Audio/LINEOUT_L"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -670,7 +675,7 @@
         "uuid": "7eeab944-6744-452c-9e4c-0b9e94b3091b"
       }
     ],
-    "used_designators": "#PWR1-136,#SYM1-2,ATAPI1-2,BACK1,C1-48,D1-25,DAC1,DISPTYPE1,FF1,J1-12,JP1-18,K1-2,L1-2,LCD1-2,MODE1,NEXT1,OLED1-3,PLAY1,PLAYPAUSE1,PREV1,Q1-4,R1-21,RCA1-2,RCA_OUT1,RCA_THRU1,REW1,RN1-3,RV1-2,SEEKBACK1,SEEKFWD1,SHUFFLE1,STOP1,STOPEJECT1,SW1-9,TP1-6,U1-21,VFD1-2,Y1-2",
+    "used_designators": "#PWR1-139,#SYM1-2,ATAPI1-2,BACK1,C1-48,D1-25,DAC1,DISPTYPE1,FF1,J1-15,JP1-18,K1-2,L1-2,LCD1-2,MODE1,NEXT1,OLED1-3,PLAY1,PLAYPAUSE1,PREV1,Q1-4,R1-28,RCA1-2,RCA_OUT1,RCA_THRU1,REW1,RN1-3,RV1-2,SEEKBACK1,SEEKFWD1,SHUFFLE1,STOP1,STOPEJECT1,SW1-9,TP1-6,U1-21,VFD1-2,Y1-2",
     "variants": []
   },
   "sheets": [

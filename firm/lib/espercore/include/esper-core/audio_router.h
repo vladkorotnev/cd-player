@@ -15,6 +15,24 @@ namespace Platform {
         ROUTE_SPDIF_CD_PORT,
         /// @brief Audio output is routed from the ESP32's I2S bus
         ROUTE_INTERNAL_CPU,
+        /// @brief Audio output is routed from the external SPDIF IN port
+        ROUTE_EXTERNAL_SPDIF,
+        /// @brief Audio output is routed from the external Optical In port
+        ROUTE_EXTERNAL_OPTICAL,
+    };
+
+    enum AudioCapabilityFlags {
+        AUDIO_CAPABILITY_NONE = 0,
+        /// @brief Set when the board is equipped with a bypass relay
+        AUDIO_CAPABILITY_BYPASS_RELAY = 1 << 0,
+        /// @brief Set when the board is equipped with a coaxial SPDIF input 
+        AUDIO_CAPABILITY_SPDIF_IN = 1 << 1,
+        /// @brief Set when the board is equipped with a coaxial SPDIF output
+        AUDIO_CAPABILITY_SPDIF_OUT = 1 << 2,
+        /// @brief Set when the board is equipped with an optical input
+        AUDIO_CAPABILITY_OPTICAL_IN = 1 << 3,
+        /// @brief Set when the board is equipped with an optical output
+        AUDIO_CAPABILITY_OPTICAL_OUT = 1 << 4,
     };
 
     class AudioRouter {
@@ -23,6 +41,7 @@ namespace Platform {
             virtual AudioStream * get_io_port_nub() = 0;
             virtual void initialize() {}
             virtual void clear_output() {}
+            virtual AudioCapabilityFlags get_capabilities() { return AUDIO_CAPABILITY_NONE; }
     };
 
     class I2SOutputAudioRouter: public AudioRouter {
@@ -54,18 +73,16 @@ namespace Platform {
     };
 
 #if (BCONF_AUDIOROUTER_TYPE == AUDIOROUTER_TYPE_WOLFSON_WM8805)
-    class WM8805AudioRouter: public I2SOutputAudioRouter{
+    class WM8805AudioRouter final: public I2SOutputAudioRouter{
     public:
         WM8805AudioRouter(WM8805 * spdif, const DACBus dac, const I2SBus i2s, const gpio_num_t bypass_relay_gpio);
 
         void initialize() override;
         void activate_route(AudioRoute) override;
         void set_deemphasis(bool);
+        AudioCapabilityFlags get_capabilities() override;
     private:
         WM8805 * _spdif;
-
-        AudioInfo cdaInputParams = AudioInfo(44100, 2, 16);
-
         const gpio_num_t relay_pin;
 
         void spdif_set_up_muting_hax();

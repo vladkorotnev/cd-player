@@ -1,0 +1,131 @@
+(footprint "RCJ-22"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 15.24 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "de0e21a3-974a-43a4-8fd3-2f2c0427720a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RCJ-22"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6dbf5680-9646-4fb0-8f9f-a321711e4576")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.sameskydevices.com/product/resource/rcj-22.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c44ac3e2-af46-44f0-9e71-0161e784f5b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Double gang RCA jack"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9cf1abad-f91d-4054-b068-c75f34cf8fb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.255 0)
+		(end 8.255 13.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "69fe20ef-3fe9-47b3-856a-cf36554cdc46")
+	)
+	(fp_rect
+		(start -8.1 6)
+		(end -6.4 9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "48d45626-4ed5-4119-b91e-5a6992288b0a")
+	)
+	(fp_rect
+		(start 8.1 6)
+		(end 6.4 9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "b8e9e10d-30d3-437c-a4cb-984da3569bb6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "05153d67-7754-4697-a258-3dc4d2fc7249")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 4 11.5)
+		(size 1.6 1.6)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "733f4286-9c52-4b64-bd9a-3cf2a8f7fc68")
+	)
+	(pad "2" thru_hole circle
+		(at -4 10.25)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "7bd6e4e6-a8ec-458f-a2d4-77514254b2f6")
+	)
+	(pad "3" thru_hole circle
+		(at 0 7)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "26951083-ae06-4030-b9da-b95091462ac0")
+	)
+	(embedded_fonts no)
+)

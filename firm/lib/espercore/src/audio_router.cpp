@@ -15,6 +15,27 @@ AudioStreamWrapper nullAs(null);
 static const char LOG_TAG[] = "AudioRouter";
 
 namespace Platform {
+    constexpr AudioCapabilityFlags operator|(AudioCapabilityFlags lhs, AudioCapabilityFlags rhs) {
+        using T = std::underlying_type_t<AudioCapabilityFlags>;
+        return static_cast<AudioCapabilityFlags>(static_cast<T>(lhs) | static_cast<T>(rhs));
+    }
+    constexpr AudioCapabilityFlags operator&(AudioCapabilityFlags lhs, AudioCapabilityFlags rhs) {
+        using T = std::underlying_type_t<AudioCapabilityFlags>;
+        return static_cast<AudioCapabilityFlags>(static_cast<T>(lhs) & static_cast<T>(rhs));
+    }
+    constexpr AudioCapabilityFlags operator~(AudioCapabilityFlags rhs) {
+        using T = std::underlying_type_t<AudioCapabilityFlags>;
+        return static_cast<AudioCapabilityFlags>(~static_cast<T>(rhs));
+    }
+    constexpr AudioCapabilityFlags& operator|=(AudioCapabilityFlags& lhs, AudioCapabilityFlags rhs) {
+        lhs = lhs | rhs;
+        return lhs;
+    }
+    constexpr AudioCapabilityFlags& operator&=(AudioCapabilityFlags& lhs, AudioCapabilityFlags rhs) {
+        lhs = lhs & rhs;
+        return lhs;
+    }
+
     I2SOutputAudioRouter::I2SOutputAudioRouter(const DACBus dac, const I2SBus i2s):
         i2s_pins(i2s), dac_pins(dac) {
         _i2s = new I2SStream();
@@ -143,6 +164,8 @@ namespace Platform {
             _spdif->set_enabled(false);
             set_mute_internal(false);
             set_deemphasis(false);
+        } else {
+            ESP_LOGE(LOG_TAG, "Unsupported audio route %i selected!", next);
         }
 
         if (current_route != ROUTE_INTERNAL_CPU) {
@@ -157,6 +180,13 @@ namespace Platform {
 
     void WM8805AudioRouter::set_mute_internal(bool mute) {
         gpio_set_level(dac_pins.unmute, !mute);
+    }
+
+    AudioCapabilityFlags WM8805AudioRouter::get_capabilities() {
+        // technically the WM8805 has more than one SPDIF I/O and thus a board can in theory have that or TOSLINK
+        // however I haven't ever made or seen anyone make a board that has any of that
+        // technically the bypass relay is also not present but it's bodged into mine and I use it actively so...
+        return relay_pin == GPIO_NUM_NC ? AudioCapabilityFlags::AUDIO_CAPABILITY_NONE : AudioCapabilityFlags::AUDIO_CAPABILITY_BYPASS_RELAY;
     }
 
     void WM8805AudioRouter::spdif_set_up_muting_hax() {

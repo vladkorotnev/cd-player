@@ -18,6 +18,11 @@ This is the ESP32 firmware for the ESPer-CDP CD player board.
 
 Work in progress!
 
+#### Memo/Todo:
+
+- SCMS on digital out by reading TOC and subcode
+- Attempt reading CD text as raw P-W subcode for older drives
+
 ### Tested CD drives (in SPDIF mode)
 
 *Note:* In data streaming mode just about any drive worked just fine.
