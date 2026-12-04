@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,16 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.5
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +248,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -675,7 +695,7 @@
         "uuid": "7eeab944-6744-452c-9e4c-0b9e94b3091b"
       }
     ],
-    "used_designators": "#PWR1-139,#SYM1-2,ATAPI1-2,BACK1,C1-48,D1-25,DAC1,DISPTYPE1,FF1,J1-15,JP1-18,K1-2,L1-2,LCD1-2,MODE1,NEXT1,OLED1-3,PLAY1,PLAYPAUSE1,PREV1,Q1-4,R1-28,RCA1-2,RCA_OUT1,RCA_THRU1,REW1,RN1-3,RV1-2,SEEKBACK1,SEEKFWD1,SHUFFLE1,STOP1,STOPEJECT1,SW1-9,TP1-6,U1-21,VFD1-2,Y1-2",
+    "used_designators": "#PWR1-142,#SYM1-2,ATAPI1-2,BACK1,C1-48,D1-25,DAC1,DISPTYPE1,FF1,J1-15,JP1-18,K1-2,L1-2,LCD1-2,MODE1,NEXT1,OLED1-3,PLAY1,PLAYPAUSE1,PREV1,Q1-4,R1-28,RCA1-2,RCA_OUT1,RCA_THRU1,REW1,RN1-3,RV1-2,SEEKBACK1,SEEKFWD1,SHUFFLE1,STOP1,STOPEJECT1,SW1-9,TP1-6,U1-21,VFD1-2,Y1-2",
     "variants": []
   },
   "sheets": [

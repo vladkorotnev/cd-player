@@ -157,14 +157,14 @@ static const ListMenuNode settings_menu("Settings", &icn_sys, std::tuple {
                 TogglePreferenceMenuNode("FTP", PREFS_KEY_BLUETOOTH_MODE_INCLUDED),
             });
         }),
-#if OTA_FVU_ENABLED
         DynamicListMenuNode("Developer", nullptr, [](DynamicListMenuNode * m) {
             m->set_content(std::tuple {
+#if OTA_FVU_ENABLED
                 TogglePreferenceMenuNode("OTA FVU", PREFS_KEY_OTAFVU_ALLOWED),
+#endif
                 TogglePreferenceMenuNode("Telnet Logging", PREFS_KEY_TELNET_LOGGER),
             });
         }),
-#endif
         ActionMenuNode("Check for Updates", [](MenuNavigator* h) { 
             h->push(std::make_shared<HttpFvuApp>(h));
         }),

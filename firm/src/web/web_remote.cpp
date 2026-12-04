@@ -26,7 +26,7 @@ Remote::RemoteCode WebRemote::code() {
 }
 
 bool WebRemote::submit_key(RemoteCode key) {
-    if(key < RVK_START_OF_NUMBERS || key > RVK_CURS_ENTER || pending == nullptr) return false;
+    if(key <= RVK_MIN_INVALID || key >= RVK_MAX_INVALID || pending == nullptr) return false;
     return xQueueSend(pending, &key, 0) == pdTRUE;
 }
 

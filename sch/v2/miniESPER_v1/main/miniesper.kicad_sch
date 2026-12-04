@@ -5502,195 +5502,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Bridged"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Bridged"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -9078,9 +8889,9 @@
 		)
 		(uuid "7eb1e344-aaf9-44ff-9527-31ea1fc98107")
 	)
-	(text "Cut on 12V model"
+	(text "Do not short on 12V model"
 		(exclude_from_sim no)
-		(at 86.614 115.824 0)
+		(at 91.948 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10582,6 +10393,16 @@
 		)
 		(uuid "202bb63d-09ab-4b78-8eb1-a40bd5177a54")
 	)
+	(label "CPU_TX"
+		(at 243.84 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22a0696a-0313-411a-8719-53e4f8bd14e0")
+	)
 	(label "USB_DN"
 		(at 62.23 148.59 0)
 		(effects
@@ -10592,27 +10413,7 @@
 		)
 		(uuid "22b9fc4c-d55b-4565-b9f3-731af27e5477")
 	)
-	(label "CPU_RX"
-		(at 243.84 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2f799729-ad30-4345-ae09-f8fdc1d99390")
-	)
-	(label "CPU_TX"
-		(at 243.84 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3b914071-7188-4060-9ed1-2a43ef5eac0f")
-	)
-	(label "CPU_RX_5V"
+	(label "CPU_TX_5V"
 		(at 264.16 69.85 0)
 		(effects
 			(font
@@ -10620,7 +10421,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4b9da04d-33d3-4799-a40e-0b36c649db52")
+		(uuid "576d4a43-c7f7-4057-8bef-7d6dab02d60c")
 	)
 	(label "~{ATAPI_CS_5V}"
 		(at 264.16 44.45 0)
@@ -10631,6 +10432,16 @@
 			(justify left bottom)
 		)
 		(uuid "589a90fb-a708-4acf-971b-abc94093d959")
+	)
+	(label "CPU_RX_5V"
+		(at 264.16 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63778b82-63d6-44fc-a4e5-5ad08f6208bc")
 	)
 	(label "ATAPI_MOSI_5V"
 		(at 350.52 46.99 180)
@@ -10701,6 +10512,16 @@
 			(justify right bottom)
 		)
 		(uuid "b971671b-8ad4-4c85-a656-91214dbf3eab")
+	)
+	(label "CPU_RX"
+		(at 243.84 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b9cd94d9-b388-4a32-b7ed-fe9e8708a552")
 	)
 	(label "ATAPI_SCK_5V"
 		(at 264.16 49.53 0)
@@ -10801,16 +10622,6 @@
 			(justify right bottom)
 		)
 		(uuid "eef0e004-7d28-40d7-ae8f-1f1ae4cf7072")
-	)
-	(label "CPU_TX_5V"
-		(at 264.16 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ef232f47-aca6-4b2c-818b-320f0a5b1bd4")
 	)
 	(label "~{ATAPI_BURST_5V}"
 		(at 370.84 57.15 180)
@@ -11023,6 +10834,30 @@
 		(uuid "335b3090-4cf6-4622-a45c-ad326cd965b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 376.0797 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 342.9 232.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "33fba9b7-a183-43b7-abbd-dfcf2eb7e216")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.3467 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11319,6 +11154,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 342.9 227.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8bae9416-61f5-417c-b3fb-9df40a926973")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.4072 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -16303,6 +16162,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 342.9 224.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a44f592-347e-45a4-9cc8-5ba2c0c5f68b")
+		(property "Reference" "#PWR0140"
+			(at 346.71 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 339.09 224.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 342.9 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 342.9 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ad06a44-fadc-465d-abf9-cf6f3c80e723")
+		)
+		(instances
+			(project "miniesper"
+				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
+					(reference "#PWR0140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 379.73 24.13 90)
 		(mirror x)
@@ -16483,6 +16421,85 @@
 			(project "miniesper"
 				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 342.9 234.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6da33618-372c-4f98-a11d-f17a8881dc1f")
+		(property "Reference" "#PWR0142"
+			(at 336.55 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 339.09 234.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 342.9 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 342.9 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "397c4887-bc79-4638-9b75-7b0a82794574")
+		)
+		(instances
+			(project "miniesper"
+				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -18158,6 +18175,100 @@
 			(project "miniesper"
 				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
 					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 347.98 227.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ec72fe0-89d3-4ee8-9f22-3e01bacee05c")
+		(property "Reference" "J15"
+			(at 350.52 227.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Reserved"
+			(at 350.52 229.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 347.98 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 347.98 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "1b4e5b43-eb89-4ea3-a498-cd66c0aec4bc")
+		)
+		(pin "4"
+			(uuid "c707c9d1-7001-44a6-b7dd-b59576bb3a23")
+		)
+		(pin "3"
+			(uuid "438a9f4e-611a-497b-93af-4832e3a8a19a")
+		)
+		(pin "2"
+			(uuid "c3997e9b-8963-43ff-999d-18e3263f5044")
+		)
+		(pin "5"
+			(uuid "1d7053b6-0cd2-4085-83f5-1c5d8cdb984c")
+		)
+		(pin "1"
+			(uuid "741412a5-6f83-4783-a5d7-4355eb5864ab")
+		)
+		(instances
+			(project "miniesper"
+				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
+					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -20451,6 +20562,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 342.9 222.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7557a29-add9-43d1-ad42-9f17d84027e9")
+		(property "Reference" "#PWR0127"
+			(at 346.71 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 339.09 222.2499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 342.9 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 342.9 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f419aba1-b180-4619-9fb3-b704d4196f80")
+		)
+		(instances
+			(project "miniesper"
+				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
+					(reference "#PWR0127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 78.74 241.3 0)
 		(unit 1)
@@ -21048,7 +21238,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
 			(at 157.48 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -21365,7 +21555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 202.692 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -21408,6 +21598,85 @@
 			(project "miniesper"
 				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 342.9 229.87 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e837c821-b69a-4c92-9794-6976da306f9e")
+		(property "Reference" "#PWR0141"
+			(at 336.55 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 339.09 229.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 342.9 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 342.9 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6e5e982-4979-4527-84f6-0673b77a13d6")
+		)
+		(instances
+			(project "miniesper"
+				(path "/5b2cb61c-5321-41bf-9d8a-557c30a848fb"
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -21608,7 +21877,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 202.692 247.65 90)
 			(hide yes)
 			(show_name no)
@@ -22279,7 +22548,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
+		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 68.58 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -22310,7 +22579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
 			(at 68.58 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -22322,7 +22591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 127 0)
+			(at 68.58 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22332,7 +22601,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+		(property "Description" "Solder Jumper, 2-pole, open"
 			(at 68.58 125.73 0)
 			(hide yes)
 			(show_name no)

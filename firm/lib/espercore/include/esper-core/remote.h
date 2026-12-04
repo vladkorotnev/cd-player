@@ -5,6 +5,8 @@
 #include <vector>
 
 enum VirtualKey: uint32_t {
+    RVK_MIN_INVALID = 0,
+
     RVK_START_OF_NUMBERS = 1,
     RVK_NUM_0 = RVK_START_OF_NUMBERS,
     RVK_NUM_1,
@@ -50,7 +52,7 @@ enum VirtualKey: uint32_t {
 
     // TODO more if needed
 
-    RVK_MAX_INVALID = 0
+    RVK_MAX_INVALID
 };
 
 #define RVK_IS_DIGIT(rvk) ((rvk < RVK_END_OF_NUMBERS) && (rvk >= RVK_START_OF_NUMBERS))

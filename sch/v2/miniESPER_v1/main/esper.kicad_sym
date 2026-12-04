@@ -4696,9 +4696,9 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -22.86 0)
+				(at -11.43 -25.4 0)
 				(length 3.81)
-				(name "SDA"
+				(name "SCL"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4714,9 +4714,9 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -25.4 0)
+				(at -11.43 -22.86 0)
 				(length 3.81)
-				(name "SCL"
+				(name "SDA"
 					(effects
 						(font
 							(size 1.27 1.27)
