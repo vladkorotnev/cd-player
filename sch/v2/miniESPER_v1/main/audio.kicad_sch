@@ -6591,6 +6591,12 @@
 		(uuid "015255b7-6c24-47a3-94ae-36e095ee9c99")
 	)
 	(junction
+		(at 186.69 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "046898f8-6792-4582-9da2-806933f60526")
+	)
+	(junction
 		(at 223.52 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7197,6 +7203,16 @@
 			(type default)
 		)
 		(uuid "368fdcbd-0ab0-4fb2-b90f-89b36f1f3f20")
+	)
+	(wire
+		(pts
+			(xy 195.58 182.88) (xy 186.69 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "372721e3-5c55-4806-b8a1-25196aa0bc46")
 	)
 	(wire
 		(pts
@@ -8190,6 +8206,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 182.88) (xy 186.69 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7398ffc-4a44-4bb7-9c44-ab6a7671f0fe")
+	)
+	(wire
+		(pts
 			(xy 353.06 231.14) (xy 375.92 231.14)
 		)
 		(stroke
@@ -9167,30 +9193,6 @@
 			(justify right bottom)
 		)
 		(uuid "fcea96d3-024a-4f2a-8146-b504618acb11")
-	)
-	(global_label "~{RESET}"
-		(shape input)
-		(at 195.58 182.88 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1d78777d-dda4-4ad3-953b-68d53d6ae93e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.8497 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(global_label "SCL"
 		(shape input)
@@ -10797,7 +10799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_5x0603"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_5x1206"
 			(at 170.815 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -13004,7 +13006,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 283.21 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13874,7 +13876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 228.6 38.608 90)
 			(hide yes)
 			(show_name no)
@@ -14551,7 +14553,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "220"
 			(at 374.65 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16000,7 +16002,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 221.9452 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -17457,7 +17459,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 228.6 36.068 90)
 			(hide yes)
 			(show_name no)
@@ -17538,7 +17540,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 254 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -19121,7 +19123,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 237.1852 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19363,7 +19365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 249.8852 44.45 0)
 			(hide yes)
 			(show_name no)

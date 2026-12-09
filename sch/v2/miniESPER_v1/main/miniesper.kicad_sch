@@ -10373,6 +10373,16 @@
 		)
 		(uuid "17856010-8103-41ec-bddd-15da9f0b058e")
 	)
+	(label "ATAPI_MISO_5V"
+		(at 264.16 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18021ee1-1562-41d9-a319-3583e22a2b59")
+	)
 	(label "ATAPI_MOSI_5V"
 		(at 264.16 54.61 0)
 		(effects
@@ -10413,6 +10423,16 @@
 		)
 		(uuid "22b9fc4c-d55b-4565-b9f3-731af27e5477")
 	)
+	(label "CPU_RX_5V"
+		(at 264.16 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3eec6128-3073-44c6-bfc1-6ab221540cb4")
+	)
 	(label "CPU_TX_5V"
 		(at 264.16 69.85 0)
 		(effects
@@ -10432,16 +10452,6 @@
 			(justify left bottom)
 		)
 		(uuid "589a90fb-a708-4acf-971b-abc94093d959")
-	)
-	(label "CPU_RX_5V"
-		(at 264.16 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "63778b82-63d6-44fc-a4e5-5ad08f6208bc")
 	)
 	(label "ATAPI_MOSI_5V"
 		(at 350.52 46.99 180)
@@ -10513,16 +10523,6 @@
 		)
 		(uuid "b971671b-8ad4-4c85-a656-91214dbf3eab")
 	)
-	(label "CPU_RX"
-		(at 243.84 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b9cd94d9-b388-4a32-b7ed-fe9e8708a552")
-	)
 	(label "ATAPI_SCK_5V"
 		(at 264.16 49.53 0)
 		(effects
@@ -10542,6 +10542,16 @@
 			(justify right bottom)
 		)
 		(uuid "c13ea59a-67fb-470a-98d3-c025c422959d")
+	)
+	(label "CPU_RX"
+		(at 243.84 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c1adf444-57f0-46b2-939f-b54a587ad6ae")
 	)
 	(label "ATAPI_SCK_5V"
 		(at 350.52 41.91 180)
@@ -10572,16 +10582,6 @@
 			(justify right bottom)
 		)
 		(uuid "cd2d6328-4b0f-4b22-9aaf-a59fb05d9276")
-	)
-	(label "ATAPI_MISO_5V"
-		(at 264.16 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d016e620-51e0-47bb-8f26-249ec524176c")
 	)
 	(label "ATAPI_WRITE_5V"
 		(at 264.16 64.77 0)
@@ -10871,6 +10871,30 @@
 	)
 	(global_label "ATAPI_MISO"
 		(shape input)
+		(at 243.84 121.92 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34241ed6-8fae-498f-a1ce-374eb4951890")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230.2714 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ATAPI_MISO"
+		(shape input)
 		(at 100.33 66.04 180)
 		(fields_autoplaced yes)
 		(effects
@@ -10914,30 +10938,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "ATAPI_MISO"
-		(shape input)
-		(at 243.84 116.84 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "41d7466d-37bc-4f2d-a11c-069923cc3807")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 230.2714 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -14874,7 +14874,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TO_DRIVE_BD"
+		(property "Value" "To CD Board"
 			(at 387.35 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16343,7 +16343,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "To_Disp_Bd"
+		(property "Value" "To Display"
 			(at 388.62 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16764,7 +16764,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "To_Btn_Bd"
+		(property "Value" "To Keypad"
 			(at 387.35 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|143755000|62305000|69caa61a-0420-4c40-85c3-37a67c6c0b58|75190003-7631-4d62-ab8b-415c534f47e9",
+          "intended by design to allow shorting pins easily when relay is not installed"
+        ],
+        [
+          "courtyards_overlap|147020000|53755000|69caa61a-0420-4c40-85c3-37a67c6c0b58|98f651eb-82fb-41d1-a1ed-eb8570a66776",
+          "intended by design to allow shorting pins easily when relay is not installed"
+        ]
+      ],
       "meta": {
         "version": 2
       },

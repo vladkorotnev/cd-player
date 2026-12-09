@@ -9727,7 +9727,7 @@
 			(uuid "4cdcfaa1-debb-4b0f-958b-ec5f9e8d1432")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR097")
 					(unit 1)
@@ -9805,7 +9805,7 @@
 			(uuid "f899fa4f-8772-4784-ad6c-1ce791a1c19d")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0106")
 					(unit 1)
@@ -9921,7 +9921,7 @@
 			(uuid "da728b10-a23d-415a-9a04-9cf9b6bb78c9")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U4")
 					(unit 2)
@@ -10003,7 +10003,7 @@
 			(uuid "b65a59ab-e9cd-49a4-8b12-895ca9243fec")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C44")
 					(unit 1)
@@ -10081,7 +10081,7 @@
 			(uuid "b3f105f2-06de-4b99-9cf6-101e23953a7a")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0103")
 					(unit 1)
@@ -10161,7 +10161,7 @@
 			(uuid "ef3b54db-b228-4efb-851c-e170f6c445ca")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C6")
 					(unit 1)
@@ -10243,7 +10243,7 @@
 			(uuid "3f4eb658-ab62-4fdc-ae5c-dec7b8212753")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C47")
 					(unit 1)
@@ -10321,7 +10321,7 @@
 			(uuid "38897e50-3628-4e71-83d7-67b2e46b89d9")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0104")
 					(unit 1)
@@ -10400,7 +10400,7 @@
 			(uuid "ce966fa2-e683-4e6e-aad2-bbc4b61deef2")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0101")
 					(unit 1)
@@ -10440,7 +10440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 378.46 117.1448 0)
 			(hide yes)
 			(show_name no)
@@ -10480,7 +10480,7 @@
 			(uuid "6ed62879-3429-46a3-a282-7aefaabda8b6")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C43")
 					(unit 1)
@@ -10559,7 +10559,7 @@
 			(uuid "98b511a8-9d33-45e7-a2a4-1935d340ddd3")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR01")
 					(unit 1)
@@ -10638,7 +10638,7 @@
 			(uuid "dfb2d9f5-6df1-4dac-8080-9fd23a2b1374")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR034")
 					(unit 1)
@@ -10716,7 +10716,7 @@
 			(uuid "aa9e79a8-4a1e-4c75-ad0d-8f5e5ef3db9a")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR025")
 					(unit 1)
@@ -10808,7 +10808,7 @@
 			(uuid "d4dacaae-9ebb-465f-9b5f-89c5384d8b5c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U18")
 					(unit 1)
@@ -10924,7 +10924,7 @@
 			(uuid "da728b10-a23d-415a-9a04-9cf9b6bb78ca")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U4")
 					(unit 1)
@@ -11002,7 +11002,7 @@
 			(uuid "4fec5331-d66d-45b5-b7bc-d6fe50a4fbd7")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR099")
 					(unit 1)
@@ -11080,7 +11080,7 @@
 			(uuid "cca0801d-d2aa-4337-a36d-0a051bfead14")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR06")
 					(unit 1)
@@ -11119,7 +11119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 378.46 112.0648 0)
 			(hide yes)
 			(show_name no)
@@ -11159,7 +11159,7 @@
 			(uuid "62270805-f104-4b08-8d5b-213228cb47df")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C42")
 					(unit 1)
@@ -11238,7 +11238,7 @@
 			(uuid "70b9a698-6681-48c1-9200-f7baa499303a")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR072")
 					(unit 1)
@@ -11316,7 +11316,7 @@
 			(uuid "7a1c5cd0-5452-4eab-93dd-0be8d5787053")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR050")
 					(unit 1)
@@ -11394,7 +11394,7 @@
 			(uuid "8e6c8c1d-34c7-468f-853c-d66ee056a1ae")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR015")
 					(unit 1)
@@ -11473,7 +11473,7 @@
 			(uuid "98b511a8-9d33-45e7-a2a4-1935d340ddd4")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR05")
 					(unit 1)
@@ -11551,7 +11551,7 @@
 			(uuid "fe2b9fab-29ac-46df-8fdc-a14030fb97d6")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR023")
 					(unit 1)
@@ -11630,7 +11630,7 @@
 			(uuid "a90b5516-d4b0-4d58-a564-fa78625eef57")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR056")
 					(unit 1)
@@ -11752,7 +11752,7 @@
 			(uuid "18e54062-14b8-4482-840a-5063b9420c8e")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U6")
 					(unit 3)
@@ -11830,7 +11830,7 @@
 			(uuid "b838c4b4-2cab-4b58-b894-fbf517166c44")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0102")
 					(unit 1)
@@ -11908,7 +11908,7 @@
 			(uuid "0ce4e16c-b227-4bed-b4c6-01bfc512e404")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR016")
 					(unit 1)
@@ -11986,7 +11986,7 @@
 			(uuid "e22b9083-3a53-4b8b-a8a3-588e716e9b01")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR021")
 					(unit 1)
@@ -12065,7 +12065,7 @@
 			(uuid "11993e62-a62d-4a58-a21f-7f98bfd9356e")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR073")
 					(unit 1)
@@ -12181,7 +12181,7 @@
 			(uuid "da728b10-a23d-415a-9a04-9cf9b6bb78cb")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U4")
 					(unit 3)
@@ -12220,7 +12220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 378.46 91.7448 0)
 			(hide yes)
 			(show_name no)
@@ -12260,7 +12260,7 @@
 			(uuid "e6e2c58c-02a4-4030-9f11-e7b289f0b03c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C40")
 					(unit 1)
@@ -12339,7 +12339,7 @@
 			(uuid "42d69ecd-e975-4e96-b501-fe8c70c2ab53")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR062")
 					(unit 1)
@@ -12417,7 +12417,7 @@
 			(uuid "98208ab1-f0f2-4367-97b5-7ccfcc328a48")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR065")
 					(unit 1)
@@ -12496,7 +12496,7 @@
 			(uuid "672b77a8-e0f4-41a8-88cb-ab40cf8a6dd1")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR028")
 					(unit 1)
@@ -12578,7 +12578,7 @@
 			(uuid "efd7d168-a5cd-4000-a9aa-96f9245aad33")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C39")
 					(unit 1)
@@ -12657,7 +12657,7 @@
 			(uuid "8c5abc5e-e064-4b41-98ee-ee54f992a0ab")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR040")
 					(unit 1)
@@ -12786,7 +12786,7 @@
 			(uuid "1ae4f5c0-2e1a-4f82-abce-4414e0d9500f")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "J1")
 					(unit 1)
@@ -12868,7 +12868,7 @@
 			(uuid "822da874-5ecd-4ba7-a2db-1d0107c23295")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C46")
 					(unit 1)
@@ -12982,7 +12982,7 @@
 			(uuid "3e60d680-12d0-4752-9d0d-929edf42615b")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "CN1")
 					(unit 1)
@@ -13062,7 +13062,7 @@
 			(uuid "2cbd1613-de97-4465-b157-a2bfa5833436")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C3")
 					(unit 1)
@@ -13145,7 +13145,7 @@
 			(uuid "9bccf6bd-9b04-49f1-80af-26b21828d87c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U17")
 					(unit 1)
@@ -13231,7 +13231,7 @@
 			(uuid "ac952bab-8de9-4ac6-92ea-f656c1213194")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "Y1")
 					(unit 1)
@@ -13311,7 +13311,7 @@
 			(uuid "57b8f823-7c65-4d41-abb5-f98459296b06")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C23")
 					(unit 1)
@@ -13390,7 +13390,7 @@
 			(uuid "98b511a8-9d33-45e7-a2a4-1935d340ddd5")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR02")
 					(unit 1)
@@ -13552,7 +13552,7 @@
 			(uuid "3692fbf3-0bf0-45af-9550-15b25a8de644")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U3")
 					(unit 1)
@@ -13674,7 +13674,7 @@
 			(uuid "5a3b9999-ae80-4d51-a37a-f1882968d658")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U6")
 					(unit 1)
@@ -13796,7 +13796,7 @@
 			(uuid "50e04d10-466c-45de-986d-45544b974bc7")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U6")
 					(unit 2)
@@ -13875,7 +13875,7 @@
 			(uuid "140f6c85-16d3-47e1-9204-b63efbe9eb98")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR035")
 					(unit 1)
@@ -13953,7 +13953,7 @@
 			(uuid "cd68b0c9-96aa-4d72-85f0-661934b1bd13")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR022")
 					(unit 1)
@@ -14032,7 +14032,7 @@
 			(uuid "1b940cff-9b8f-42fd-a14a-0bafa949618d")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR039")
 					(unit 1)
@@ -14111,7 +14111,7 @@
 			(uuid "c13430e2-b327-41c2-9f4a-012e68b2e25e")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR063")
 					(unit 1)
@@ -14191,7 +14191,7 @@
 			(uuid "44de5766-f260-411f-9316-80183c7426c6")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C4")
 					(unit 1)
@@ -14269,7 +14269,7 @@
 			(uuid "59587fee-7b54-4ba6-887c-ae7d9d2b14ee")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR051")
 					(unit 1)
@@ -14351,7 +14351,7 @@
 			(uuid "f7bb4559-ed58-4ca6-87cb-58ed937dc133")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C2")
 					(unit 1)
@@ -14430,7 +14430,7 @@
 			(uuid "6aaf1771-a2fc-4d9a-a079-4175b312f619")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR067")
 					(unit 1)
@@ -14508,7 +14508,7 @@
 			(uuid "4ebbdf3d-c4b0-4577-a72f-d912ecaa2362")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR054")
 					(unit 1)
@@ -14586,7 +14586,7 @@
 			(uuid "ca77021f-fb2a-4fe7-8210-ec126fc8f3ca")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR033")
 					(unit 1)
@@ -14665,7 +14665,7 @@
 			(uuid "1d20a7e0-8247-42f8-8599-92e12e65b16a")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R9")
 					(unit 1)
@@ -14744,7 +14744,7 @@
 			(uuid "98b511a8-9d33-45e7-a2a4-1935d340ddd6")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR04")
 					(unit 1)
@@ -14826,7 +14826,7 @@
 			(uuid "f41c992d-281b-47b6-81ba-9f706defdaed")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R20")
 					(unit 1)
@@ -14905,7 +14905,7 @@
 			(uuid "b8e7d11a-83b1-4792-b483-83f5debd20ed")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0121")
 					(unit 1)
@@ -14983,7 +14983,7 @@
 			(uuid "17bf6ce3-aa4a-4084-a1ef-bde9a5b86aec")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR017")
 					(unit 1)
@@ -15063,7 +15063,7 @@
 			(uuid "61dc6574-73c0-4df0-afe0-85c48e9e22c3")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R18")
 					(unit 1)
@@ -15142,7 +15142,7 @@
 			(uuid "744b8100-b7cb-4475-b9bc-5d899e24367a")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR061")
 					(unit 1)
@@ -15220,7 +15220,7 @@
 			(uuid "6f579b69-17f6-4fdc-a7dd-8b7656fc307c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR098")
 					(unit 1)
@@ -15299,7 +15299,7 @@
 			(uuid "14ec09dc-5c78-4cbc-af6b-41a50d711207")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR041")
 					(unit 1)
@@ -15377,7 +15377,7 @@
 			(uuid "11088387-e328-45d8-87c1-f792c2216eef")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR019")
 					(unit 1)
@@ -15455,7 +15455,7 @@
 			(uuid "4606b437-f633-4893-bc50-2df03c22067e")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR036")
 					(unit 1)
@@ -15720,7 +15720,7 @@
 			(uuid "40adfdcc-9dbb-41a3-9c23-29ccc0e51732")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U16")
 					(unit 1)
@@ -15799,7 +15799,7 @@
 			(uuid "42be6702-b31e-489b-9245-7ca796f96788")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR069")
 					(unit 1)
@@ -15878,7 +15878,7 @@
 			(uuid "99cfc1da-8580-4202-b8a7-d55f887d59bc")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0119")
 					(unit 1)
@@ -15960,7 +15960,7 @@
 			(uuid "72e88eaa-d54d-47de-abed-969f737e0159")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C37")
 					(unit 1)
@@ -16038,7 +16038,7 @@
 			(uuid "21a0d84b-bef5-4090-92ef-34aad1209d4a")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR066")
 					(unit 1)
@@ -16162,7 +16162,7 @@
 			(uuid "188cb80c-1204-4f37-95cb-5824f3f269f9")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U5")
 					(unit 1)
@@ -16202,7 +16202,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 378.46 96.8248 0)
 			(hide yes)
 			(show_name no)
@@ -16242,7 +16242,7 @@
 			(uuid "ffe253bf-4dfe-4bfc-b9d5-4c2dd0fd869f")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C41")
 					(unit 1)
@@ -16322,7 +16322,7 @@
 			(uuid "cda9224f-8458-456c-973f-be642739681c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C9")
 					(unit 1)
@@ -16404,7 +16404,7 @@
 			(uuid "7b5bc769-13b0-419b-ad51-9a1fbc80af78")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R2")
 					(unit 1)
@@ -16482,7 +16482,7 @@
 			(uuid "49e33ee6-1eb3-412a-ac8f-db55fb2fe1ef")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR020")
 					(unit 1)
@@ -16564,7 +16564,7 @@
 			(uuid "e2e4ea43-7981-47a9-9624-ee8782d5636d")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C5")
 					(unit 1)
@@ -16654,7 +16654,7 @@
 			(uuid "be30f0eb-b659-4602-b7e9-d3c85ce34081")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "D4")
 					(unit 1)
@@ -16734,7 +16734,7 @@
 			(uuid "4e9cc7e6-1017-4c73-b306-3ebf78a25553")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C8")
 					(unit 1)
@@ -16812,7 +16812,7 @@
 			(uuid "25a70900-2686-49b4-9d3f-41bf896f4459")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR052")
 					(unit 1)
@@ -16890,7 +16890,7 @@
 			(uuid "3bafb303-a143-4dd6-933a-4e40d1f4ee34")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0109")
 					(unit 1)
@@ -17052,7 +17052,7 @@
 			(uuid "eec6e9d6-00b5-4ff7-9ca9-b7f0ff9aef93")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U9")
 					(unit 1)
@@ -17131,7 +17131,7 @@
 			(uuid "17e0e095-714b-4552-8a64-4dbe0a26db47")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0107")
 					(unit 1)
@@ -17247,7 +17247,7 @@
 			(uuid "422e9eba-9045-41a2-a7e8-11f9d8d926e1")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U4")
 					(unit 4)
@@ -17326,7 +17326,7 @@
 			(uuid "47132dac-373a-4d47-866e-3b2cdc9bc948")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR071")
 					(unit 1)
@@ -17406,7 +17406,7 @@
 			(uuid "c9966ec3-390a-4ef6-ad30-f0e902971b93")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R19")
 					(unit 1)
@@ -17485,7 +17485,7 @@
 			(uuid "e0346721-a43e-42ce-823e-f3a9cba28043")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR027")
 					(unit 1)
@@ -17563,7 +17563,7 @@
 			(uuid "c6648d67-d8b9-41e5-b011-297b46e115df")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR055")
 					(unit 1)
@@ -17641,7 +17641,7 @@
 			(uuid "12acdefb-f9a0-4604-a1a2-7dc66504de94")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0100")
 					(unit 1)
@@ -17720,7 +17720,7 @@
 			(uuid "98b511a8-9d33-45e7-a2a4-1935d340ddd7")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR03")
 					(unit 1)
@@ -17836,7 +17836,7 @@
 			(uuid "da728b10-a23d-415a-9a04-9cf9b6bb78c8")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U4")
 					(unit 5)
@@ -17918,7 +17918,7 @@
 			(uuid "1ea0ead9-28d7-4d9e-8915-4a467d4ef0a5")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R3")
 					(unit 1)
@@ -17998,7 +17998,7 @@
 			(uuid "bd69ae54-67c6-4aa6-a578-b618b9e45a73")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C7")
 					(unit 1)
@@ -18077,7 +18077,7 @@
 			(uuid "abb81f64-d61a-4029-811e-e813cd2fc22e")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0118")
 					(unit 1)
@@ -18159,7 +18159,7 @@
 			(uuid "4f1a7e63-2a0e-4c86-bec9-4764f6ce007f")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C35")
 					(unit 1)
@@ -18238,7 +18238,7 @@
 			(uuid "f7bcfbd2-0b7d-45ea-b48b-6c045ba527ba")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR029")
 					(unit 1)
@@ -18320,7 +18320,7 @@
 			(uuid "d892e0d6-17cb-4804-8535-ce056956927b")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C38")
 					(unit 1)
@@ -18398,7 +18398,7 @@
 			(uuid "06ce5f5d-361e-4125-93ce-a3dd890c4f50")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR0111")
 					(unit 1)
@@ -18477,7 +18477,7 @@
 			(uuid "f23445a2-2334-496a-a385-3743609ecb6d")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR057")
 					(unit 1)
@@ -18556,7 +18556,7 @@
 			(uuid "be808e97-11f4-4c39-9d5f-7cbcf5311c2c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR058")
 					(unit 1)
@@ -18638,7 +18638,7 @@
 			(uuid "dcf7db86-dd6e-4224-858d-8b11129287ab")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R1")
 					(unit 1)
@@ -18716,7 +18716,7 @@
 			(uuid "8f348614-2420-45d7-a5bc-542bfc76601c")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR018")
 					(unit 1)
@@ -18794,7 +18794,7 @@
 			(uuid "e65b9a33-fb76-4099-8951-9c2b002957cd")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR024")
 					(unit 1)
@@ -18876,7 +18876,7 @@
 			(uuid "b73785d5-e4aa-4771-9b55-0aa0dc0183bf")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C36")
 					(unit 1)
@@ -18955,7 +18955,7 @@
 			(uuid "a673faca-18cb-4b57-b02b-eeea8336d39b")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR068")
 					(unit 1)
@@ -19034,7 +19034,7 @@
 			(uuid "1f4fbe58-b397-4787-bb40-044dc75e0fb3")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR053")
 					(unit 1)
@@ -19113,7 +19113,7 @@
 			(uuid "0840eaac-938a-441c-94bd-a61070afad7d")
 		)
 		(instances
-			(project "drive-pcb"
+			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR026")
 					(unit 1)
