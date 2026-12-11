@@ -5,6 +5,7 @@
 #define DISP_TYPE_FUTABA_GP1232A        0x00000001
 #define DISP_TYPE_AQM1248A_SPI          0x00000002
 #define DISP_TYPE_SSD1312_SPI           0x00000003
+#define DISP_TYPE_SSD1322_SPI           0x00000004
 
 // Remote types
 #define RC_TYPE_SONY_PS2_REMOTE         0x00000001

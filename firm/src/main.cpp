@@ -132,6 +132,15 @@ void setup(void) {
       BCONF_DISPLAY_DC_PIN,
       BCONF_DISPLAY_SPI_FREQUENCY
     );
+  #elif (BCONF_DISPLAY_TYPE == DISP_TYPE_SSD1322_SPI)
+    hardware_display = new Graphics::Hardware::SSD1322Driver(
+      BCONF_DISPLAY_SPI_HOST,
+      BCONF_DISPLAY_SPI_SCLK_PIN,
+      BCONF_DISPLAY_SPI_MOSI_PIN,
+      BCONF_DISPLAY_SPI_CS_PIN,
+      BCONF_DISPLAY_DC_PIN,
+      BCONF_DISPLAY_SPI_FREQUENCY
+    );
   #elif (BCONF_DISPLAY_TYPE == DISP_TYPE_NULL)
     hardware_display = new Graphics::Hardware::NullDisplayDriver();
   #else
