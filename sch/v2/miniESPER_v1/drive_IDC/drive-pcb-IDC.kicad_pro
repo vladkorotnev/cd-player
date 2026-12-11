@@ -214,6 +214,7 @@
       ],
       "track_widths": [
         0.0,
+        0.3,
         0.6,
         0.8
       ],
@@ -731,7 +732,7 @@
         "uuid": "15c2f4c0-552a-4f97-89cf-e5bae911265b"
       }
     ],
-    "used_designators": "#PWR1-41,#PWR50-61,#PWR65-72,#PWR97-113,#PWR118-120,#PWR123,ATAPI1-2,C1-9,C23,C35-44,C46-47,CN1-4,D1-2,D4,J1-2,J7,R1-6,R9,R18-21,RN1-3,U3-6,U8-9,U16-18,Y1",
+    "used_designators": "#PWR1-47,#PWR50-63,#PWR65-75,#PWR97-113,#PWR118-121,#PWR123,ATAPI1-2,C1-9,C23,C35-44,C46-47,CN1-4,D1-2,D4,J1-2,J7,R1-6,R9,R18-21,RN1-3,U3-6,U8-9,U16-18,Y1",
     "variants": []
   },
   "sheets": [

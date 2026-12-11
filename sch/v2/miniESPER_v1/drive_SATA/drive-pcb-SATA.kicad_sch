@@ -7528,6 +7528,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 198.12) (xy 40.64 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4924cea5-220b-4b69-b768-f2ed3862c8e1")
+	)
+	(wire
+		(pts
 			(xy 354.33 99.06) (xy 365.76 99.06)
 		)
 		(stroke
@@ -7738,6 +7748,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 210.82) (xy 40.64 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff308f9-cf3b-4e06-93e3-bc3943e22ab8")
+	)
+	(wire
+		(pts
 			(xy 326.39 95.25) (xy 312.42 95.25)
 		)
 		(stroke
@@ -7755,6 +7775,16 @@
 			(type default)
 		)
 		(uuid "718d524c-bc37-4e8e-b4f5-ced503e1d3aa")
+	)
+	(wire
+		(pts
+			(xy 40.64 182.88) (xy 49.53 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733524f1-cd97-42ab-8e9e-909156e0b309")
 	)
 	(wire
 		(pts
@@ -7958,6 +7988,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 203.2) (xy 40.64 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f87c025-4adf-434f-8df0-ecede9538242")
+	)
+	(wire
+		(pts
 			(xy 276.86 107.95) (xy 290.83 107.95)
 		)
 		(stroke
@@ -7975,6 +8015,16 @@
 			(type default)
 		)
 		(uuid "90719a2b-06fc-416e-b57d-1b1045f5e8e3")
+	)
+	(wire
+		(pts
+			(xy 40.64 205.74) (xy 49.53 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90b7fbfd-6028-41e1-9e2e-7405a459a618")
 	)
 	(wire
 		(pts
@@ -8075,6 +8125,16 @@
 			(type default)
 		)
 		(uuid "a3dd1be3-8e68-4d89-a846-61ca33b0ecce")
+	)
+	(wire
+		(pts
+			(xy 40.64 193.04) (xy 49.53 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4fbecc7-49a9-44a0-ab45-d707df7bb5d7")
 	)
 	(wire
 		(pts
@@ -8395,6 +8455,16 @@
 			(type default)
 		)
 		(uuid "cbfe9746-cc28-493c-89a7-3f1b920341cc")
+	)
+	(wire
+		(pts
+			(xy 40.64 187.96) (xy 49.53 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd25287d-e800-4c43-982a-5f76dfa5b038")
 	)
 	(wire
 		(pts
@@ -8805,6 +8875,16 @@
 			(justify right bottom)
 		)
 		(uuid "0e68bd7f-3826-4fd9-8927-1b27e6bd0f84")
+	)
+	(label "ATAPI_WRITE_5V"
+		(at 49.53 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "109ab116-1c01-4898-bbd4-450742b7169a")
 	)
 	(label "ATAPI_CS3"
 		(at 228.6 52.07 0)
@@ -9226,6 +9306,16 @@
 		)
 		(uuid "93459035-9062-4691-8db7-d66b4bee9249")
 	)
+	(label "~{ATAPI_BURST_5V}"
+		(at 49.53 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94ff28de-ed29-401a-86cd-34513f17a924")
+	)
 	(label "DD2"
 		(at 312.42 67.31 0)
 		(effects
@@ -9245,6 +9335,16 @@
 			(justify left bottom)
 		)
 		(uuid "9a2c62c1-858e-4ee6-9886-19fbcfe4345e")
+	)
+	(label "ATAPI_MOSI_5V"
+		(at 49.53 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f783af0-8a81-4029-9814-1d33836fa261")
 	)
 	(label "~{DIOR}"
 		(at 326.39 124.46 180)
@@ -9295,6 +9395,16 @@
 			(justify left bottom)
 		)
 		(uuid "a8c8dbc0-daae-4465-8527-91e533dec842")
+	)
+	(label "ATAPI_SCK_5V"
+		(at 49.53 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9638dd5-9fce-4b55-9d57-73cb601103a6")
 	)
 	(label "DD2"
 		(at 290.83 107.95 180)
@@ -9466,6 +9576,16 @@
 		)
 		(uuid "d0afcb20-5d24-4480-a4d5-6d79bb420b27")
 	)
+	(label "ATAPI_MISO_5V"
+		(at 49.53 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d514bf01-46e7-40e0-bc92-2e4cee6f0559")
+	)
 	(label "~{ATAPI_CS_5V}"
 		(at 203.2 41.91 180)
 		(effects
@@ -9505,6 +9625,16 @@
 			(justify right bottom)
 		)
 		(uuid "d939a7c8-a12d-4869-a4e1-7ae769c9a8df")
+	)
+	(label "~{ATAPI_CS_5V}"
+		(at 49.53 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e01f40f0-a7e9-4909-96b9-c337f46a1f18")
 	)
 	(label "ATAPI_A1"
 		(at 326.39 115.57 180)
@@ -10164,6 +10294,85 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 167.64 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06cb4a94-7559-456d-b166-f196b4e429d9")
+		(property "Reference" "#PWR037"
+			(at 36.83 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.45 167.6399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbb7d53f-783a-41fe-bdd1-ab3ac914955b")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -10927,6 +11136,164 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 40.64 208.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b03ac6a-ce84-4202-b552-30101b5b72ce")
+		(property "Reference" "#PWR0122"
+			(at 36.83 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 44.45 208.2799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 40.64 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18873e1b-ccc3-4a17-bf94-a3a07ecb9de6")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR0122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 170.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e638e9d-3bca-4285-99ce-7b6bd95fe2da")
+		(property "Reference" "#PWR038"
+			(at 36.83 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.45 170.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3775d64c-1a1c-47b0-a756-67968ffb186c")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -14200,6 +14567,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDD")
+		(at 40.64 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74707b4b-3f9d-43e8-af63-f38f14e1a11f")
+		(property "Reference" "#PWR075"
+			(at 46.99 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 44.45 185.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 40.64 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22fa0443-0ef0-4da5-bce9-b225eafd8859")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 215.9 26.67 0)
 		(unit 1)
@@ -14272,6 +14718,85 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 40.64 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75f628b1-27e1-4c97-88f4-5014f2228533")
+		(property "Reference" "#PWR076"
+			(at 46.99 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 44.45 190.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 40.64 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ea13dca-2561-49a1-861a-c1e347f9a83c")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -14668,6 +15193,85 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 40.64 195.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "909acb47-ec37-4194-85c4-cecb096b8898")
+		(property "Reference" "#PWR064"
+			(at 46.99 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 44.45 195.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 40.64 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c4c43db-1fd9-4d3f-9735-8dcd20cc372c")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -15145,6 +15749,85 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 177.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d91f6c4-2907-432f-af71-2e8ef54abcb1")
+		(property "Reference" "#PWR044"
+			(at 36.83 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.45 177.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c7bc38c-19bf-4b5b-95ec-8037f0c1ecae")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -16251,6 +16934,133 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x18")
+		(at 35.56 190.5 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b350eb44-66af-4b34-afe4-f1bae3b0a49d")
+		(property "Reference" "J2"
+			(at 28.448 190.754 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x18"
+			(at 27.94 186.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_FFC-FPC:TE_1-1734839-8_1x18-1MP_P0.5mm_Horizontal"
+			(at 35.56 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 35.56 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "78866287-79db-4dd3-ae3b-d17b4a9e20ae")
+		)
+		(pin "18"
+			(uuid "4b04de3c-c21d-4da0-8a3d-90c5a2a19340")
+		)
+		(pin "17"
+			(uuid "5676e976-fd78-4f73-b4ef-d3c395f78315")
+		)
+		(pin "16"
+			(uuid "284150fd-7e72-4eac-a129-1fbdd9fee66f")
+		)
+		(pin "15"
+			(uuid "c56a0f13-6172-4e62-a7c2-55bb7f026bcf")
+		)
+		(pin "14"
+			(uuid "a273efa8-464d-450e-ac73-bf4847270207")
+		)
+		(pin "13"
+			(uuid "85f33eed-cf0e-445f-a2fc-baf5fb1e22d3")
+		)
+		(pin "12"
+			(uuid "0847bcc7-5137-4338-a7a7-1521c262d5e9")
+		)
+		(pin "11"
+			(uuid "7b86fc82-af8a-4a4d-a9d9-56dde3fb5b4d")
+		)
+		(pin "7"
+			(uuid "fdb4d520-d481-4549-9e0a-ea2513a6d00f")
+		)
+		(pin "6"
+			(uuid "c7750c92-4309-4af7-a34f-4f6db3d7f9da")
+		)
+		(pin "8"
+			(uuid "360eb8e4-95fa-4bda-bc32-f92144681a25")
+		)
+		(pin "5"
+			(uuid "96e9359a-761a-4aaf-9554-31551cb25549")
+		)
+		(pin "10"
+			(uuid "dab3c053-e4f8-4817-b874-8fdae73fdcf0")
+		)
+		(pin "4"
+			(uuid "e5f01580-9a5a-4917-b8b1-41e7fe9c6cbb")
+		)
+		(pin "3"
+			(uuid "af162505-119a-48e9-bc54-b6532c3857c6")
+		)
+		(pin "2"
+			(uuid "b8be8517-82e9-48fb-a0bf-4d93c0711a07")
+		)
+		(pin "1"
+			(uuid "ee3a958d-e30d-4bff-9263-3926b3867efd")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 303.53 34.29 90)
 		(unit 1)
@@ -17140,6 +17950,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 175.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4c62df6-0f78-4af0-9e2e-feeade690e54")
+		(property "Reference" "#PWR043"
+			(at 36.83 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.45 175.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3934f26-9d2c-4058-a0e6-553ea359c633")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xx:74LS32")
 		(at 189.23 156.21 0)
 		(unit 4)
@@ -17329,6 +18218,85 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 40.64 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cce5e98d-61cc-46ff-a577-216716bb4251")
+		(property "Reference" "#PWR074"
+			(at 46.99 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 44.45 180.3399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baf3ced0-9d24-44bc-a669-a298728a839e")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -18330,6 +19298,84 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
+		(at 40.64 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4b8d77d-b1f4-47f1-86b7-c41a38d8c337")
+		(property "Reference" "#PWR045"
+			(at 40.64 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 40.64 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 40.64 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "880df515-ac51-4e02-8ae5-aa2908d33a74")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
 		(at 294.64 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -18965,6 +20011,85 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
+		(at 40.64 172.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8cedc9c-c9c6-4462-947a-dd5a2ab72915")
+		(property "Reference" "#PWR042"
+			(at 36.83 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.45 172.7199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 40.64 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "767e1562-8d4c-4b56-950e-fc79599ff9a8")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
 		(at 203.2 64.77 90)
 		(unit 1)
 		(body_style 1)
@@ -19116,6 +20241,85 @@
 			(project "drive-pcb-SATA"
 				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 40.64 200.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fed5b66f-4fca-4121-bcb7-bf2320cc074e")
+		(property "Reference" "#PWR070"
+			(at 46.99 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 44.45 200.6599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 40.64 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa08fa28-47fd-4752-8ad5-437452895659")
+		)
+		(instances
+			(project "drive-pcb-SATA"
+				(path "/15c2f4c0-552a-4f97-89cf-e5bae911265b"
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
