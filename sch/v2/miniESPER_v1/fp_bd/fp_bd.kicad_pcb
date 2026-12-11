@@ -10333,7 +10333,7 @@
 		(descr "TE FPC connector, 06 top-side contacts, 0.5mm pitch, SMT, https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F1734839%7FC%7Fpdf%7FEnglish%7FENG_CD_1734839_C_C_1734839.pdf%7F4-1734839-0")
 		(tags "te fpc 1734839")
 		(property "Reference" "J2"
-			(at 0 -3.11 90)
+			(at -0.05 1.65 90)
 			(layer "F.SilkS")
 			(uuid "c55ce132-9c39-46bf-80d4-3162883e0126")
 			(effects
