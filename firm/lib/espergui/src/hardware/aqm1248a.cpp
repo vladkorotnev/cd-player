@@ -1,5 +1,3 @@
-#if (BCONF_DISPLAY_TYPE == DISP_TYPE_AQM1248A_SPI)
-
 #include <esper-gui/hardware/aqm1248a.h>
 #include <esper-core/lock.h>
 
@@ -246,4 +244,3 @@ void AQM1248ADriver::clear_controller_ram() {
 }
 
 }
-#endif

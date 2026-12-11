@@ -3,7 +3,9 @@
 #include <esp32-hal-gpio.h>
 
 namespace Graphics::Hardware {
-#if (BCONF_DISPLAY_TYPE == DISP_TYPE_FUTABA_GP1232A)
+
+/// @brief Driver for a Futaba GP1232A RS-232 VFD commonly found in some arcade cabinets.
+/// 99% human-made and guaranteed to work, used in the very first ESPer devices.
 class FutabaGP1232ADriver: public DisplayDriver {
 public:
     FutabaGP1232ADriver(uart_port_t uart_num, gpio_num_t rx_pin, gpio_num_t tx_pin, int baud);
@@ -38,5 +40,4 @@ private:
     SemaphoreHandle_t _portSema;
     SemaphoreHandle_t _frameSema;
 };
-#endif
 }

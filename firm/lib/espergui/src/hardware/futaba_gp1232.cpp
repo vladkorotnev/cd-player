@@ -2,8 +2,6 @@
 #include <esper-core/lock.h>
 #include <driver/uart.h>
 
-#if (BCONF_DISPLAY_TYPE == DISP_TYPE_FUTABA_GP1232A)
-
 static const char LOG_TAG[] = "GP1232";
 
 static const char init_test_string[] = "ESPer-CDP";
@@ -188,5 +186,3 @@ namespace Graphics::Hardware {
         ESP_LOGD(LOG_TAG, "Wrote %i data bytes", out > 0 ? out : 0);
     }
 }
-
-#endif

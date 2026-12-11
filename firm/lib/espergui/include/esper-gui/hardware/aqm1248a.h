@@ -7,8 +7,8 @@
 #include <freertos/semphr.h>
 
 namespace Graphics::Hardware {
-#if (BCONF_DISPLAY_TYPE == DISP_TYPE_AQM1248A_SPI)
 /// Driver for the 128x48 AQM1248A LCD module (ST7565R controller) in 4-wire SPI mode.
+/// @note This was only briefly tested for prototyping (a.k.a. vibecoded with minimal guidance) and some features might be broken.
 class AQM1248ADriver: public DisplayDriver {
 public:
     AQM1248ADriver(
@@ -51,5 +51,4 @@ private:
     uint32_t frequency;
     SemaphoreHandle_t mutex;
 };
-#endif
 }
