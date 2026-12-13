@@ -3102,6 +3102,12 @@
 		(uuid "917643cf-d427-48e1-bc48-e16356f5eaba")
 	)
 	(junction
+		(at 133.35 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00cdc9cb-7f6a-4c0a-8558-907e0eaacf3d")
+	)
+	(junction
 		(at 91.44 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3114,46 +3120,16 @@
 		(uuid "0ad098aa-65ac-4849-9531-6fb646a1c48d")
 	)
 	(junction
-		(at 187.96 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f5e7a13-9229-4fbb-9ea1-9c011b120f38")
-	)
-	(junction
 		(at 91.44 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1017ce9e-b958-4b25-9bb1-310837f9a5c2")
 	)
 	(junction
-		(at 186.69 60.96)
+		(at 133.35 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "19bc8a7b-5acd-4ae8-978e-a6ad6a9fdfcb")
-	)
-	(junction
-		(at 227.33 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e25f95b-13cd-4b91-9910-dcc784fe1684")
-	)
-	(junction
-		(at 203.2 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31b06344-a75a-489a-9a3d-860bbb458092")
-	)
-	(junction
-		(at 227.33 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e14d916-c1b5-41cc-8a8e-a6902e6b4bae")
-	)
-	(junction
-		(at 242.57 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ad2a5d2-a2bf-434c-ac86-f4453859e4dd")
+		(uuid "5ad4f4ea-6097-4b07-83eb-ddb9fdf3b8c8")
 	)
 	(junction
 		(at 46.99 146.05)
@@ -3162,16 +3138,10 @@
 		(uuid "6d415574-3bd5-467d-a23b-f2974f132bc5")
 	)
 	(junction
-		(at 242.57 76.2)
+		(at 133.35 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7308adbe-e1c0-4887-a15b-dc11d263ee95")
-	)
-	(junction
-		(at 228.6 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b6aa417-ad5a-4206-9b02-e8dec140a5a6")
+		(uuid "79c9e53a-7f14-4dd7-a83f-32400e850ac0")
 	)
 	(junction
 		(at 91.44 118.11)
@@ -3180,10 +3150,22 @@
 		(uuid "7ba1cb16-9ccf-4f42-910b-96bd4fbaf237")
 	)
 	(junction
+		(at 133.35 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c623049-2713-41ea-81ec-9947468e2e3c")
+	)
+	(junction
 		(at 46.99 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "870623a4-5d25-4d08-91d4-6739c9e1ba8b")
+	)
+	(junction
+		(at 133.35 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9083fa65-925d-4a1d-8a27-530b5a678346")
 	)
 	(junction
 		(at 91.44 107.95)
@@ -3192,34 +3174,10 @@
 		(uuid "99cb72d9-3546-4b5f-8e62-f784b3f981f7")
 	)
 	(junction
-		(at 201.93 87.63)
+		(at 133.35 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9e19fbfc-7546-458a-8959-f7659815b9fe")
-	)
-	(junction
-		(at 201.93 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9101692-1683-43ac-80f8-79648bf4c525")
-	)
-	(junction
-		(at 201.93 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "abfd9723-34d3-4385-86ce-3d5e0bb2ec93")
-	)
-	(junction
-		(at 186.69 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c87f3a11-b409-4498-bd11-39acc126818a")
-	)
-	(junction
-		(at 243.84 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d76489fb-0a29-48a5-92d1-a2c58287bf2a")
+		(uuid "bfa3079a-1147-404c-8481-909227bbcc2a")
 	)
 	(junction
 		(at 91.44 113.03)
@@ -3228,22 +3186,10 @@
 		(uuid "d850f702-a780-433a-bcc3-1a7e9974c110")
 	)
 	(junction
-		(at 186.69 114.3)
+		(at 133.35 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dbdd6452-1fa7-4483-afc9-6a69b060acb3")
-	)
-	(junction
-		(at 242.57 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7d61aa0-22f8-43fa-9180-d1db00260dde")
-	)
-	(junction
-		(at 227.33 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1006935-48b9-4f3e-942e-d242c66b3972")
+		(uuid "dfc24e3e-8b6b-4019-a8b6-c583b9a2fd90")
 	)
 	(junction
 		(at 91.44 105.41)
@@ -3251,9 +3197,15 @@
 		(color 0 0 0 0)
 		(uuid "f7f2ddb8-9c28-4d52-abd3-71c0440b770c")
 	)
+	(junction
+		(at 133.35 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fada97e7-67b4-48fa-81bc-753dd3a6e45c")
+	)
 	(wire
 		(pts
-			(xy 219.71 133.35) (xy 228.6 133.35)
+			(xy 179.07 130.81) (xy 187.96 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3270,6 +3222,16 @@
 			(type default)
 		)
 		(uuid "06fb1cf6-eb7e-4af9-846b-bf0b57d9b4c9")
+	)
+	(wire
+		(pts
+			(xy 133.35 62.23) (xy 153.67 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba65782-7edc-435c-9529-b3bfc6d3a78b")
 	)
 	(wire
 		(pts
@@ -3303,16 +3265,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 114.3) (xy 201.93 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10b2eba9-a3fe-47d7-80c6-8bc689250885")
-	)
-	(wire
-		(pts
 			(xy 123.19 87.63) (xy 133.35 87.63)
 		)
 		(stroke
@@ -3333,13 +3285,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 34.29) (xy 203.2 45.72)
+			(xy 133.35 114.3) (xy 153.67 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1ff4c7a4-dbe9-4210-a97a-bc5d9b5c15dd")
+		(uuid "1d32d421-3e18-4adb-a99e-2db351a44cbc")
 	)
 	(wire
 		(pts
@@ -3353,13 +3305,13 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 76.2) (xy 227.33 87.63)
+			(xy 133.35 49.53) (xy 152.4 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2351ac69-d9bf-41e7-bf6a-aa54bb86a905")
+		(uuid "26c037a1-a58a-4ceb-823b-d4caef064e28")
 	)
 	(wire
 		(pts
@@ -3393,26 +3345,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 102.87) (xy 227.33 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3964ef60-f4b3-4fc6-8fb3-483bf22c889d")
-	)
-	(wire
-		(pts
-			(xy 201.93 60.96) (xy 201.93 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40e0fc62-3219-4866-abea-ed132f338b83")
-	)
-	(wire
-		(pts
 			(xy 78.74 102.87) (xy 57.15 102.87)
 		)
 		(stroke
@@ -3443,7 +3375,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 102.87) (xy 227.33 102.87)
+			(xy 179.07 100.33) (xy 186.69 100.33)
 		)
 		(stroke
 			(width 0)
@@ -3453,7 +3385,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 76.2) (xy 227.33 76.2)
+			(xy 180.34 73.66) (xy 186.69 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3470,6 +3402,16 @@
 			(type default)
 		)
 		(uuid "510f0ad8-9903-47a7-821e-5f14958ef16c")
+	)
+	(wire
+		(pts
+			(xy 133.35 87.63) (xy 153.67 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567ad519-2d08-4fbb-9d76-25f5dbfb6826")
 	)
 	(wire
 		(pts
@@ -3503,16 +3445,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 133.35) (xy 243.84 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72dd14b9-0b65-48f2-a557-e79a50344b2b")
-	)
-	(wire
-		(pts
 			(xy 25.4 121.92) (xy 25.4 115.57)
 		)
 		(stroke
@@ -3523,27 +3455,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 87.63) (xy 186.69 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78a330d6-6ce6-4615-bb7c-3909df9e6dd1")
-	)
-	(wire
-		(pts
-			(xy 186.69 60.96) (xy 186.69 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e0d7d77-815e-46d0-884c-a3207bddb26b")
-	)
-	(wire
-		(pts
-			(xy 222.25 48.26) (xy 227.33 48.26)
+			(xy 181.61 45.72) (xy 186.69 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3603,6 +3515,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 74.93) (xy 153.67 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96c84641-a292-4f79-a073-a7e473f520ff")
+	)
+	(wire
+		(pts
 			(xy 29.21 161.29) (xy 35.56 161.29)
 		)
 		(stroke
@@ -3610,6 +3532,16 @@
 			(type default)
 		)
 		(uuid "9cdbe454-cbd8-4bc3-a55b-812eceba1312")
+	)
+	(wire
+		(pts
+			(xy 133.35 128.27) (xy 153.67 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d133eae-5b7c-4565-a9fc-05b7cedafc64")
 	)
 	(wire
 		(pts
@@ -3733,16 +3665,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 133.35) (xy 228.6 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be44f822-a596-4082-baab-18efac3c604c")
-	)
-	(wire
-		(pts
 			(xy 78.74 113.03) (xy 57.15 113.03)
 		)
 		(stroke
@@ -3763,23 +3685,23 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 87.63) (xy 201.93 99.06)
+			(xy 133.35 36.83) (xy 151.13 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c0782e79-fea2-42f7-969f-e3fb8a9649bb")
+		(uuid "c1ca2d8c-1421-40a5-9e34-2aba37ca70f4")
 	)
 	(wire
 		(pts
-			(xy 227.33 48.26) (xy 227.33 59.69)
+			(xy 133.35 100.33) (xy 153.67 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c4483e7d-8ecf-43f7-be7e-6c4988ea5108")
+		(uuid "c41dfeb1-f842-4c4d-82f0-7241ac530bae")
 	)
 	(wire
 		(pts
@@ -3823,26 +3745,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 76.2) (xy 242.57 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d63b767f-d8e7-4213-a11d-3e73d288e059")
-	)
-	(wire
-		(pts
-			(xy 186.69 114.3) (xy 186.69 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8b12783-ca6f-4b77-8c99-10596f891031")
-	)
-	(wire
-		(pts
 			(xy 78.74 115.57) (xy 57.15 115.57)
 		)
 		(stroke
@@ -3853,16 +3755,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 34.29) (xy 187.96 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4797591-7a28-4f37-b663-79cd299f761b")
-	)
-	(wire
-		(pts
 			(xy 91.44 118.11) (xy 91.44 115.57)
 		)
 		(stroke
@@ -3870,16 +3762,6 @@
 			(type default)
 		)
 		(uuid "e6b75dbe-d485-42b8-afce-be9a373809ba")
-	)
-	(wire
-		(pts
-			(xy 242.57 48.26) (xy 242.57 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f02c73ab-e11b-45cd-8110-b8ec175196f9")
 	)
 	(wire
 		(pts
@@ -3900,16 +3782,6 @@
 			(type default)
 		)
 		(uuid "fd158c98-4cfe-42e6-af4c-3d8cfe53d808")
-	)
-	(wire
-		(pts
-			(xy 242.57 102.87) (xy 242.57 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd494b83-09a9-4be8-86cb-fe204e8f50be")
 	)
 	(label "BTN_PLAY"
 		(at 123.19 49.53 180)
@@ -4042,7 +3914,7 @@
 		(uuid "5ec95453-4ca8-4eff-948b-20963d9a8c1a")
 	)
 	(label "LED_MODE"
-		(at 219.71 133.35 180)
+		(at 179.07 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4062,7 +3934,7 @@
 		(uuid "61aa0093-8542-4166-9c06-0362aecc4db1")
 	)
 	(label "LED_TRKFWD"
-		(at 219.71 102.87 180)
+		(at 179.07 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4082,7 +3954,7 @@
 		(uuid "638f0345-ad75-433b-875c-a5237db1587e")
 	)
 	(label "LED_SEEKFWD"
-		(at 220.98 76.2 180)
+		(at 180.34 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4202,7 +4074,7 @@
 		(uuid "da3f26fb-192d-406b-a566-048acfda3844")
 	)
 	(label "LED_PLAY"
-		(at 222.25 48.26 180)
+		(at 181.61 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4424,6 +4296,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push_45deg")
+		(at 156.21 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0280dfd7-e3da-4426-bb58-411551209e47")
+		(property "Reference" "SWT5"
+			(at 156.21 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause / Station 1"
+			(at 156.21 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 156.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 156.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1dc4ba36-61fc-446c-8cd7-479313ddecd4")
+		)
+		(pin "1"
+			(uuid "2ed2bf39-7c51-4d4a-9f76-da26ac2c53d3")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "SWT5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 69.85 33.02 90)
 		(mirror x)
@@ -4498,6 +4451,87 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "#PWR0166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_45deg")
+		(at 156.21 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c6b46c5-9955-4fa4-bd0a-fa52aa1ed602")
+		(property "Reference" "SWT6"
+			(at 156.21 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause / Station 1"
+			(at 156.21 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 156.21 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 156.21 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0808f1d5-f7a3-4e5f-8db0-547eb67f6a56")
+		)
+		(pin "1"
+			(uuid "3fe2ade9-44bd-43e7-8e71-72540c4fec06")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "SWT6")
 					(unit 1)
 				)
 			)
@@ -4792,96 +4826,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "#PWR0163")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 190.5 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13e6b03e-b4e8-46dd-a130-c61ee6380ad8")
-		(property "Reference" "D13"
-			(at 188.9125 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 188.9125 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 190.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 190.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 190.5 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64233a51-c4c0-4b39-9bb5-f096ed4ce68a")
-		)
-		(pin "2"
-			(uuid "50f764d2-17d8-4a04-8c41-fa9fe123ad70")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -5311,7 +5255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5599,6 +5543,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push_45deg")
+		(at 156.21 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21dfa374-9558-40e3-92b4-fb84be815d4f")
+		(property "Reference" "SWT3"
+			(at 156.21 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause / Station 1"
+			(at 156.21 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 156.21 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 156.21 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4cd88a07-59e5-48b5-b93d-7723b14072e1")
+		)
+		(pin "1"
+			(uuid "0498e9cc-7672-4eba-a814-61eb370bb393")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "SWT3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 158.75 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2269301b-713f-41bf-b67e-f179fea9a353")
+		(property "Reference" "#PWR05"
+			(at 165.1 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 162.56 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 158.75 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269e9")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 35.56 166.37 270)
 		(mirror x)
@@ -5708,7 +5812,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5788,7 +5892,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5917,8 +6021,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 238.76 102.87 90)
+		(lib_id "power:GNDD")
+		(at 158.75 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5927,9 +6031,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2fb28378-dfdc-45c0-8391-35575a27948b")
-		(property "Reference" "R6"
-			(at 238.76 96.52 90)
+		(uuid "29d43bd2-c7c0-4f79-878b-5903c36d0d1b")
+		(property "Reference" "#PWR02"
+			(at 165.1 119.38 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5938,18 +6043,19 @@
 				)
 			)
 		)
-		(property "Value" "330"
-			(at 238.76 99.06 90)
+		(property "Value" "GNDD"
+			(at 162.56 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 238.76 104.648 90)
+		(property "Footprint" ""
+			(at 158.75 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5960,7 +6066,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 102.87 0)
+			(at 158.75 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 158.75 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269ea")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 198.12 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fb28378-dfdc-45c0-8391-35575a27948b")
+		(property "Reference" "R6"
+			(at 198.12 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 198.12 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 198.12 102.108 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,7 +6154,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 238.76 102.87 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6188,7 +6371,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6237,8 +6420,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 231.14 76.2 0)
+		(lib_id "power:GNDD")
+		(at 157.48 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6247,9 +6430,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3f3f0d1b-fe7f-4b89-bfb7-d67d999b148b")
-		(property "Reference" "D4"
-			(at 229.5525 69.85 0)
+		(uuid "3f19b56c-b3c0-4d4b-a4f8-5fd0ff7c47b9")
+		(property "Reference" "#PWR07"
+			(at 163.83 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6258,18 +6442,19 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 229.5525 72.39 0)
+		(property "Value" "GNDD"
+			(at 161.29 54.6099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 231.14 76.2 0)
+		(property "Footprint" ""
+			(at 157.48 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6280,7 +6465,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 76.2 0)
+			(at 157.48 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 157.48 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269eb")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 190.5 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f3f0d1b-fe7f-4b89-bfb7-d67d999b148b")
+		(property "Reference" "D4"
+			(at 188.9125 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 188.9125 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +6553,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 231.14 76.2 0)
+			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6302,7 +6564,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 76.2 0)
+			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6439,7 +6701,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
 			(at 191.77 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6703,6 +6965,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDD")
+		(at 158.75 92.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "453bcbed-0ac4-4e2a-b9f9-92475f142dac")
+		(property "Reference" "#PWR04"
+			(at 165.1 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 162.56 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 158.75 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269ec")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 64.77 33.02 0)
 		(mirror y)
@@ -6876,8 +7217,87 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDD")
+		(at 158.75 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47315cf0-1dea-48d1-a4a9-746172224fc9")
+		(property "Reference" "#PWR03"
+			(at 165.1 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 162.56 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 158.75 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269ed")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
-		(at 243.84 133.35 270)
+		(at 203.2 130.81 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6889,7 +7309,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a496d9f-f901-4a64-b669-0c486d376201")
 		(property "Reference" "#PWR0148"
-			(at 240.03 133.35 0)
+			(at 199.39 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6900,7 +7320,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 247.65 133.3499 90)
+			(at 207.01 130.8099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6911,7 +7331,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 243.84 133.35 0)
+			(at 203.2 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6922,7 +7342,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 133.35 0)
+			(at 203.2 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6933,7 +7353,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 243.84 133.35 0)
+			(at 203.2 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6956,99 +7376,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 231.14 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4ad24e40-7227-43c3-ac5c-104b17e3965d")
-		(property "Reference" "D14"
-			(at 229.5525 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 229.5525 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 231.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 231.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "79e568aa-3ec5-4d40-8310-bdc9fff3667c")
-		)
-		(pin "2"
-			(uuid "0e0dea13-fb47-4ab8-807a-20235e5f6ae6")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
-		(at 242.57 48.26 270)
+		(at 201.93 45.72 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7060,7 +7389,7 @@
 		(fields_autoplaced yes)
 		(uuid "4bb2922a-d0a2-419b-b0ce-ffb07cc6c71e")
 		(property "Reference" "#PWR0154"
-			(at 238.76 48.26 0)
+			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +7400,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 246.38 48.2599 90)
+			(at 205.74 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7082,7 +7411,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 48.26 0)
+			(at 201.93 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7093,7 +7422,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 48.26 0)
+			(at 201.93 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7104,7 +7433,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 242.57 48.26 0)
+			(at 201.93 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7207,7 +7536,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 242.57 76.2 270)
+		(at 201.93 73.66 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7219,7 +7548,7 @@
 		(fields_autoplaced yes)
 		(uuid "5197f415-c70e-413c-a631-aa09b4a493d6")
 		(property "Reference" "#PWR0152"
-			(at 238.76 76.2 0)
+			(at 198.12 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7230,7 +7559,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 246.38 76.1999 90)
+			(at 205.74 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7241,7 +7570,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 76.2 0)
+			(at 201.93 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7252,7 +7581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 76.2 0)
+			(at 201.93 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7263,7 +7592,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 242.57 76.2 0)
+			(at 201.93 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7280,188 +7609,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "#PWR0152")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 231.14 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52c8e50f-a64f-4810-b76d-ba19d51753e0")
-		(property "Reference" "D12"
-			(at 229.5525 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 229.5525 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 231.14 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 231.14 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "664a213e-ccaf-4be6-8635-5bba29b517bc")
-		)
-		(pin "2"
-			(uuid "fb18ec3a-d092-48ae-924c-85f34598266c")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 191.77 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52c95194-412a-4ec9-b864-d53f0f79dd90")
-		(property "Reference" "D9"
-			(at 190.1825 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 190.1825 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 191.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 191.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 191.77 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f549039f-5c1e-42d8-be7d-5c2d8c5a9802")
-		)
-		(pin "2"
-			(uuid "689a2a0c-d30c-4390-b36b-4b62b7118167")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -7709,7 +7856,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 240.03 133.35 90)
+		(at 199.39 130.81 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7720,7 +7867,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ec05ae9-e69b-4afe-b1b4-3595c0d03ac2")
 		(property "Reference" "R8"
-			(at 240.03 127 90)
+			(at 199.39 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7730,7 +7877,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 240.03 129.54 90)
+			(at 199.39 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7740,7 +7887,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 240.03 135.128 90)
+			(at 199.39 132.588 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7751,7 +7898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 133.35 0)
+			(at 199.39 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7762,7 +7909,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 240.03 133.35 0)
+			(at 199.39 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7782,97 +7929,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 190.5 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f9a4ef1-7f9b-4902-87e1-d13e516e7b51")
-		(property "Reference" "D15"
-			(at 188.9125 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 188.9125 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 190.5 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 190.5 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 190.5 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70ec178d-f501-4230-a2ad-15c6967391d6")
-		)
-		(pin "2"
-			(uuid "825e297f-b618-4e24-ac66-7784e78ef910")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -8208,7 +8264,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 231.14 48.26 0)
+		(at 190.5 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8219,7 +8275,7 @@
 		(fields_autoplaced yes)
 		(uuid "678cebf4-f272-4251-bc0d-cfa0860b4554")
 		(property "Reference" "D2"
-			(at 229.5525 41.91 0)
+			(at 188.9125 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8229,7 +8285,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 229.5525 44.45 0)
+			(at 188.9125 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8238,8 +8294,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 231.14 48.26 0)
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
+			(at 190.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8250,7 +8306,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 48.26 0)
+			(at 190.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +8317,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 231.14 48.26 0)
+			(at 190.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8272,7 +8328,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 48.26 0)
+			(at 190.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,8 +8509,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 232.41 144.78 0)
+		(lib_id "Switch:SW_Push_45deg")
+		(at 156.21 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8463,9 +8519,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7076ead4-63c5-427e-9172-3c490bb23861")
-		(property "Reference" "D16"
-			(at 230.8225 138.43 0)
+		(uuid "6eb6d399-dae6-45e6-ba24-69c81986a858")
+		(property "Reference" "SWT4"
+			(at 156.21 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8474,8 +8530,9 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 230.8225 140.97 0)
+		(property "Value" "Play/Pause / Station 1"
+			(at 156.21 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8484,8 +8541,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 232.41 144.78 0)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 156.21 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8496,7 +8553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 144.78 0)
+			(at 156.21 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8506,8 +8563,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 232.41 144.78 0)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 156.21 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8516,28 +8573,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 232.41 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a537fea-536a-4b09-8206-a85777d9958b")
 		)
 		(pin "2"
-			(uuid "2e310bc2-af4e-4756-a183-4d307dfd79cc")
+			(uuid "6004b506-1ac1-4d82-b1b5-e9ec51a1cec5")
+		)
+		(pin "1"
+			(uuid "88d59d10-e375-415b-a68a-c482c100467b")
 		)
 		(instances
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D16")
+					(reference "SWT4")
 					(unit 1)
 				)
 			)
@@ -8733,7 +8779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
 			(at 190.5 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8900,7 +8946,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
 			(at 190.5 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8960,8 +9006,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 198.12 71.12 90)
+		(lib_id "Switch:SW_Push_45deg")
+		(at 156.21 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8970,9 +9016,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7cd59866-4d5f-44e6-9d16-80b003b77838")
-		(property "Reference" "R11"
-			(at 198.12 64.77 90)
+		(uuid "785d0b63-6b09-4914-94ab-7c4a448e9753")
+		(property "Reference" "SWT7"
+			(at 156.21 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8981,8 +9027,9 @@
 				)
 			)
 		)
-		(property "Value" "330"
-			(at 198.12 67.31 90)
+		(property "Value" "Play/Pause / Station 1"
+			(at 156.21 111.76 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8991,8 +9038,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 198.12 72.898 90)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 156.21 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9003,7 +9050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 71.12 0)
+			(at 156.21 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9013,8 +9060,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 198.12 71.12 0)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 156.21 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9025,15 +9072,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44d4")
+			(uuid "5bf3e1c2-9cce-4cb2-babc-f80020c39d15")
 		)
 		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda6646b")
+			(uuid "319a6730-b0fb-4437-bb03-67fd5847a889")
 		)
 		(instances
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R11")
+					(reference "SWT7")
 					(unit 1)
 				)
 			)
@@ -9120,7 +9167,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 231.14 102.87 0)
+		(at 190.5 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9131,7 +9178,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f5caab4-b510-4b71-9c73-9df172652504")
 		(property "Reference" "D6"
-			(at 229.5525 96.52 0)
+			(at 188.9125 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9141,7 +9188,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 229.5525 99.06 0)
+			(at 188.9125 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9150,8 +9197,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 231.14 102.87 0)
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
+			(at 190.5 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9162,7 +9209,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 102.87 0)
+			(at 190.5 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9173,7 +9220,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 231.14 102.87 0)
+			(at 190.5 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9184,7 +9231,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 102.87 0)
+			(at 190.5 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9367,7 +9414,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 238.76 76.2 90)
+		(at 198.12 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9378,7 +9425,7 @@
 		(fields_autoplaced yes)
 		(uuid "889f9f01-d692-4706-994d-078971331770")
 		(property "Reference" "R4"
-			(at 238.76 69.85 90)
+			(at 198.12 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9388,7 +9435,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 238.76 72.39 90)
+			(at 198.12 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9398,7 +9445,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 238.76 77.978 90)
+			(at 198.12 75.438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9409,7 +9456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 76.2 0)
+			(at 198.12 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9420,7 +9467,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 238.76 76.2 0)
+			(at 198.12 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9648,8 +9695,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 198.12 99.06 90)
+		(lib_id "power:GNDD")
+		(at 158.75 67.31 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9658,9 +9705,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8ffb0640-725d-40d6-bd55-52de9cc12533")
-		(property "Reference" "R13"
-			(at 198.12 92.71 90)
+		(uuid "94b932a0-de30-4d5c-8e2a-9f9f2a63ed48")
+		(property "Reference" "#PWR06"
+			(at 165.1 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9669,18 +9717,19 @@
 				)
 			)
 		)
-		(property "Value" "330"
-			(at 198.12 95.25 90)
+		(property "Value" "GNDD"
+			(at 162.56 67.3099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 198.12 100.838 90)
+		(property "Footprint" ""
+			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9691,7 +9740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 99.06 0)
+			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9701,8 +9750,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 198.12 99.06 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9711,97 +9760,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44d7")
 		)
 		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda6646e")
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269ee")
 		)
 		(instances
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 199.39 45.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9025b7f5-6322-4b33-b8cc-caf476fe6ecf")
-		(property "Reference" "R9"
-			(at 199.39 39.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 199.39 41.91 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 199.39 47.498 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 199.39 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44d8")
-		)
-		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda6646f")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R9")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -9809,7 +9775,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 232.41 133.35 0)
+		(at 191.77 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9820,7 +9786,7 @@
 		(fields_autoplaced yes)
 		(uuid "9506f2cd-29b7-4c08-bf16-51c05f8f6999")
 		(property "Reference" "D8"
-			(at 230.8225 127 0)
+			(at 190.1825 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9830,7 +9796,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 230.8225 129.54 0)
+			(at 190.1825 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9839,8 +9805,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 232.41 133.35 0)
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
+			(at 191.77 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9851,7 +9817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 133.35 0)
+			(at 191.77 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,7 +9828,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 232.41 133.35 0)
+			(at 191.77 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9873,7 +9839,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 232.41 133.35 0)
+			(at 191.77 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10136,7 +10102,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 242.57 102.87 270)
+		(at 201.93 100.33 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10148,7 +10114,7 @@
 		(fields_autoplaced yes)
 		(uuid "9d110d70-7097-453f-a537-5b3f7ad75e6c")
 		(property "Reference" "#PWR0150"
-			(at 238.76 102.87 0)
+			(at 198.12 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10159,7 +10125,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 246.38 102.8699 90)
+			(at 205.74 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10170,7 +10136,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 102.87 0)
+			(at 201.93 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10181,7 +10147,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 102.87 0)
+			(at 201.93 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10192,7 +10158,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 242.57 102.87 0)
+			(at 201.93 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10209,86 +10175,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "#PWR0150")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 238.76 87.63 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e5aa2c0-3912-4a58-844e-79fc8b12a232")
-		(property "Reference" "R12"
-			(at 238.76 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 238.76 83.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 238.76 89.408 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 238.76 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44d9")
-		)
-		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda66470")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -10326,7 +10212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10369,86 +10255,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "SW4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 198.12 125.73 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a5e464c6-566c-46f7-a45a-030de3a879fc")
-		(property "Reference" "R15"
-			(at 198.12 119.38 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 198.12 121.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 198.12 127.508 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 198.12 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44da")
-		)
-		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda66471")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10725,7 +10531,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+		(property "Footprint" "fp_bd:LED_1206_3216Metric_ReverseMount_Hole1.8x2.4mm_OrTHT"
 			(at 190.5 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -11057,7 +10863,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -11137,7 +10943,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11180,6 +10986,85 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 158.75 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b98a4eda-0fc4-42cd-8385-07bd3f9e86d6")
+		(property "Reference" "#PWR01"
+			(at 165.1 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 162.56 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 158.75 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffa2e0f-c3e2-4b31-8ebf-ee68587269ef")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -11344,97 +11229,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 231.14 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bff7a582-4d9f-49a9-a95c-33c8ad2dad00")
-		(property "Reference" "D10"
-			(at 229.5525 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 229.5525 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 231.14 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 231.14 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 231.14 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e0522c0-c3a5-4d18-8c33-3418dc6b32c3")
-		)
-		(pin "2"
-			(uuid "e41f33f4-b663-41ce-9fbb-860939b0cc59")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 29.21 153.67 90)
 		(mirror x)
@@ -11589,86 +11383,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "#PWR0153")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 240.03 144.78 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c954a661-31ec-4d30-a8a3-15bf5b8cdf06")
-		(property "Reference" "R16"
-			(at 240.03 138.43 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 240.03 140.97 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 240.03 146.558 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 240.03 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44db")
-		)
-		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda66472")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11913,7 +11627,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 238.76 48.26 90)
+		(at 198.12 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11924,7 +11638,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3e0f8f5-c722-4bec-bf22-86145e2f702b")
 		(property "Reference" "R2"
-			(at 238.76 41.91 90)
+			(at 198.12 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11934,7 +11648,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 238.76 44.45 90)
+			(at 198.12 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11944,7 +11658,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 238.76 50.038 90)
+			(at 198.12 47.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11955,7 +11669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 48.26 0)
+			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11966,7 +11680,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 238.76 48.26 0)
+			(at 198.12 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11986,166 +11700,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 238.76 114.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d86f877a-1809-4897-a6e9-78a53ec863e7")
-		(property "Reference" "R14"
-			(at 238.76 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 238.76 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 238.76 116.078 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 238.76 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44dd")
-		)
-		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda66474")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 238.76 59.69 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d9203f0d-318a-42ae-b60f-75bee4526fb2")
-		(property "Reference" "R10"
-			(at 238.76 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 238.76 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 238.76 61.468 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 238.76 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3656bffa-593b-4059-bac1-6b045e3e44de")
-		)
-		(pin "1"
-			(uuid "0523c2a5-e628-4923-ac95-7066fda66475")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12305,6 +11859,87 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "#PWR0144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_45deg")
+		(at 156.21 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eeea1fda-e9e4-4735-9467-2709f2416964")
+		(property "Reference" "SWT8"
+			(at 156.21 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause / Station 1"
+			(at 156.21 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "789d3e46-350f-4536-8ef2-6a3d738d1bdf")
+		)
+		(pin "1"
+			(uuid "3130211b-a76d-49d0-b2a9-e8457c366ed9")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "SWT8")
 					(unit 1)
 				)
 			)
@@ -12471,6 +12106,167 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push_45deg")
+		(at 154.94 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0f9503e-d9a3-4eed-b9f0-41b2dc3c7344")
+		(property "Reference" "SWT2"
+			(at 154.94 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause / Station 1"
+			(at 154.94 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 154.94 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 154.94 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e1b333f7-3fb2-4967-a1df-8726cb40c5af")
+		)
+		(pin "1"
+			(uuid "96f7d0d5-3782-44be-9fce-d90c1ffe3c96")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "SWT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_45deg")
+		(at 153.67 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f39ac46c-b5d3-41e1-9552-9fe9459914ef")
+		(property "Reference" "SWT1"
+			(at 153.67 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Stop/Eject"
+			(at 153.67 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43SMTR"
+			(at 153.67 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 153.67 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2fbc85f1-c6f4-4a5b-b1da-e240aa1cf992")
+		)
+		(pin "1"
+			(uuid "f7ff93ea-6974-487c-a216-7a2b08021395")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "SWT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_45deg")
 		(at 135.89 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -12501,7 +12297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+		(property "Footprint" "key-switches:SW_MX_Kailh_Choc_V1V2_THT_Hybrid"
 			(at 135.89 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12544,97 +12340,6 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 190.5 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fe0b0c37-ad38-4763-a3d9-0463e478ed51")
-		(property "Reference" "D11"
-			(at 188.9125 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 188.9125 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 190.5 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 190.5 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 190.5 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "505fa99f-1346-4acf-8e44-e1730a730dd2")
-		)
-		(pin "2"
-			(uuid "8d3d9ef4-523b-4ec4-a6a0-0cc62c8ced06")
-		)
-		(instances
-			(project "fp_bd"
-				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
-					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -12715,6 +12420,86 @@
 			(project "fp_bd"
 				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 156.21 41.91 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fede1a05-5b07-47a8-a944-b0bf84373ccd")
+		(property "Reference" "#PWR0168"
+			(at 162.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 160.02 41.9099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 156.21 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf4ab338-c992-4282-bd21-e120af65dd23")
+		)
+		(instances
+			(project "fp_bd"
+				(path "/a87eb854-bf44-43ce-a8a6-8e7a01258be3"
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
