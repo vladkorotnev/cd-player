@@ -5620,10 +5620,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -2.54 -3.81 0)
+				(pin input line
+					(at -2.54 -10.16 0)
 					(length 2.54)
-					(name "Vcc"
+					(name "Vout"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5656,10 +5656,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -2.54 -10.16 0)
+				(pin power_in line
+					(at -2.54 -3.81 0)
 					(length 2.54)
-					(name "Vout"
+					(name "Vcc"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5677,7 +5677,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "esper:PLT133/T10W"
+		(symbol "esper:PLT133/T"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5736,7 +5736,7 @@
 					)
 				)
 			)
-			(symbol "PLT133/T10W_1_1"
+			(symbol "PLT133/T_1_1"
 				(rectangle
 					(start 0 -1.27)
 					(end 12.7 -11.43)
@@ -5769,10 +5769,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -2.54 -3.81 0)
+				(pin passive line
+					(at -2.54 -8.89 0)
 					(length 2.54)
-					(name "Vin"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5805,10 +5805,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -2.54 -8.89 0)
+				(pin input line
+					(at -2.54 -3.81 0)
 					(length 2.54)
-					(name "GND"
+					(name "Vin"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6777,6 +6777,12 @@
 		(uuid "a3d5172c-e2b0-4031-9250-4bafceab7504")
 	)
 	(junction
+		(at 60.96 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a86a4f86-69a8-4ee9-8713-f98e9e66d073")
+	)
+	(junction
 		(at 337.82 195.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7113,6 +7119,16 @@
 			(type default)
 		)
 		(uuid "2961ab30-a9e9-4e82-98e8-dd821752924b")
+	)
+	(wire
+		(pts
+			(xy 63.5 116.84) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "296559e3-10d2-4c22-b7ac-885f28f6de42")
 	)
 	(wire
 		(pts
@@ -7996,6 +8012,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 116.84) (xy 60.96 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae643c48-02d2-45b0-ad5c-8ff83dbf9025")
+	)
+	(wire
+		(pts
 			(xy 359.41 222.25) (xy 359.41 220.98)
 		)
 		(stroke
@@ -8583,6 +8609,16 @@
 			(type default)
 		)
 		(uuid "f19e7575-bb30-4546-af48-e0aea5f4bc1f")
+	)
+	(wire
+		(pts
+			(xy 60.96 116.84) (xy 41.91 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c0723e-8331-4ca9-b3a5-da034863b046")
 	)
 	(wire
 		(pts
@@ -9479,6 +9515,85 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 60.96 127 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00bbb82c-a5b6-443e-834b-9f19f34b9835")
+		(property "Reference" "#PWR064"
+			(at 60.96 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 60.96 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 60.96 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abb0db60-02e2-4772-8e3e-2246339fa641")
+		)
+		(instances
+			(project "miniesper"
+				(path "/7eeab944-6744-452c-9e4c-0b9e94b3091b"
+					(reference "#PWR064")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -12483,7 +12598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "esper:PLT133/T10W")
+		(lib_id "esper:PLT133/T")
 		(at 384.81 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -12515,7 +12630,7 @@
 				)
 			)
 		)
-		(property "Footprint" "iobd:PLT133_T10W"
+		(property "Footprint" "iobd:PLR135_T"
 			(at 384.81 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12580,18 +12695,17 @@
 		(fields_autoplaced yes)
 		(uuid "506cf838-e316-408a-9b2d-696b5db0b188")
 		(property "Reference" "U9"
-			(at 25.4 119.3799 0)
+			(at 33.02 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "OPT_IN"
-			(at 39.37 113.03 0)
+		(property "Value" "OPTICAL IN"
+			(at 33.02 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13049,6 +13163,85 @@
 			(project "miniesper"
 				(path "/7eeab944-6744-452c-9e4c-0b9e94b3091b"
 					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 60.96 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68534c2e-beef-4d8a-b327-8d0a63b4100e")
+		(property "Reference" "C38"
+			(at 57.404 119.126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 57.404 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 61.9252 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 60.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "001f6793-5b3b-4fc1-aaad-b6314d317dc9")
+		)
+		(pin "2"
+			(uuid "bdb61729-3587-45d9-99ab-da469a1abfb0")
+		)
+		(instances
+			(project "miniesper"
+				(path "/7eeab944-6744-452c-9e4c-0b9e94b3091b"
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -18236,7 +18429,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 41.91 116.84 270)
+		(at 63.5 116.84 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18247,7 +18440,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb86a92f-3bd7-471e-b93c-9ecf06b3dbae")
 		(property "Reference" "#PWR0111"
-			(at 38.1 116.84 0)
+			(at 59.69 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18258,7 +18451,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 45.72 116.8399 90)
+			(at 67.31 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18269,7 +18462,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 116.84 0)
+			(at 63.5 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18280,7 +18473,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 116.84 0)
+			(at 63.5 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18291,7 +18484,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 41.91 116.84 0)
+			(at 63.5 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

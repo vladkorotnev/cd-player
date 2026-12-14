@@ -77,6 +77,47 @@
 		(layer "F.CrtYd")
 		(uuid "d4c73c4f-d202-4c97-8938-243cdfbf752b")
 	)
+	(fp_rect
+		(start -1.94 0)
+		(end 9.56 11.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8bcc99cd-4e75-44b5-abc8-ca38436fb468")
+	)
+	(fp_line
+		(start -0.94 0)
+		(end -0.94 -2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71e168b4-b84b-44bd-8292-10eeaf3f92c2")
+	)
+	(fp_line
+		(start -0.94 -2.3)
+		(end 8.56 -2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4795f3ac-bbd7-40ff-85ac-6df721f2ec10")
+	)
+	(fp_line
+		(start 8.56 -2.3)
+		(end 8.56 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9f07007e-52cf-4ea7-b8ea-9d98c3e59e67")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
@@ -133,4 +174,15 @@
 		(uuid "01588c72-9ebe-43bd-830e-ba3267cc3232")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/iobd.3dshapes/PLR135_T_PLT133_T.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

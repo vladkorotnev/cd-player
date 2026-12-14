@@ -88,6 +88,123 @@
 		(layer "Edge.Cuts")
 		(uuid "b8e9e10d-30d3-437c-a4cb-984da3569bb6")
 	)
+	(fp_poly
+		(pts
+			(xy -12 0) (xy 8 0) (xy 8 2.25) (xy 6.5 2.25)
+			(xy 6.5 6.25) (xy 8.4 6.25) (xy 8.4 8.75) (xy 6.5 8.75)
+			(xy 6.5 12) (xy -6.5 12) (xy -6.5 8.75) (xy -8.4 8.75)
+			(xy -8.4 8) (xy -12 8)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0d9a4558-ad62-4756-ab08-b498934c6c1a")
+	)
+	(fp_line
+		(start -8 0)
+		(end -8 2.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6cc06465-b012-4d0e-985f-28e3271c4708")
+	)
+	(fp_line
+		(start -8 2.25)
+		(end 8 2.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f897e616-e817-49be-8806-3f16a4ddb736")
+	)
+	(fp_line
+		(start -5.1 0)
+		(end -5.1 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6ea413af-328b-40b6-b135-4be40ea396e9")
+	)
+	(fp_line
+		(start -5.1 -1.4)
+		(end 5.1 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3447d93-5212-4547-bb3d-cd408c7c9d8f")
+	)
+	(fp_line
+		(start 5.1 -1.4)
+		(end 5.1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "265699af-09e4-493d-b331-f6ec5954ad22")
+	)
+	(fp_line
+		(start -4.15 -1.4)
+		(end -4.15 -6.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3e6b7c86-78a7-4bbc-9486-67b826fd24f0")
+	)
+	(fp_arc
+		(start -4.15 -6.8)
+		(mid -3.85711 -7.50711)
+		(end -3.15 -7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8c04ce4-56c3-487f-8f0c-1d0771986f50")
+	)
+	(fp_line
+		(start -3.15 -7.8)
+		(end 3.15 -7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3c67745c-13a0-41dc-8c65-ee16a869fcd4")
+	)
+	(fp_arc
+		(start 3.15 -7.8)
+		(mid 3.85711 -7.50711)
+		(end 4.15 -6.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "94756950-6166-41a4-9de9-8cab4f23c74d")
+	)
+	(fp_line
+		(start 4.15 -6.8)
+		(end 4.15 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b2fd2b1f-b9aa-43e9-8ce8-6f39d20a4f2f")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
@@ -128,4 +245,15 @@
 		(uuid "26951083-ae06-4030-b9da-b95091462ac0")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/iobd.3dshapes/RCJ-2211.step"
+		(offset
+			(xyz 0 -1.464516 14.62647)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 180)
+		)
+	)
 )
