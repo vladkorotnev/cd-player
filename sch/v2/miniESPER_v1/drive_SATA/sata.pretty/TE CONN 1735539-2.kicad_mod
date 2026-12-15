@@ -431,4 +431,15 @@
 		(uuid "8c152615-83d0-40b6-ac6d-0a9c841c034f")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../drive.3dshapes/TE_1735539-2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

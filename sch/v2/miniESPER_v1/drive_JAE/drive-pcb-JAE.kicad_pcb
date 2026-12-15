@@ -123,7 +123,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/Users/akasaka/.tmpdisk/tmpfs/test/")
+			(outputdirectory "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/jae/")
 		)
 	)
 	(footprint "Resistor_SMD:R_Array_Convex_8x0602"
@@ -2852,6 +2852,17 @@
 			(uuid "539cbd37-8c50-4131-8fc5-e03cf13f0d1d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../drive.3dshapes/JAE_KX14-50K2DE.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
@@ -37012,7 +37023,7 @@
 			(uuid "94f50228-0a11-41f3-8b52-7d58db19eda8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_1-1734839-8_1x18-1MP_P0.5mm_Horizontal.step"
+		(model "${KIPRJMOD}/../drive.3dshapes/TE_1-1734839-8.step"
 			(offset
 				(xyz 0 0 0)
 			)

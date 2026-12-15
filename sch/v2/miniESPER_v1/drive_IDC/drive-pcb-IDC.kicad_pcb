@@ -123,7 +123,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/Users/akasaka/.tmpdisk/tmpfs/test/")
+			(outputdirectory "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/idc/")
 		)
 	)
 	(footprint "Resistor_SMD:R_Array_Convex_8x0602"
@@ -32290,7 +32290,7 @@
 			(uuid "94f50228-0a11-41f3-8b52-7d58db19eda8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_1-1734839-8_1x18-1MP_P0.5mm_Horizontal.step"
+		(model "${KIPRJMOD}/../drive.3dshapes/TE_1-1734839-8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37291,7 +37291,7 @@
 			(uuid "60bac23e-6c36-467d-9bc7-4a86b8dc49b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_1-1734839-8_1x18-1MP_P0.5mm_Horizontal.step"
+		(model "${KIPRJMOD}/../drive.3dshapes/TE_1-1734839-8.step"
 			(offset
 				(xyz 0 0 0)
 			)

@@ -562,9 +562,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/main/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../../../../.tmpdisk/tmpfs/miniesper.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""

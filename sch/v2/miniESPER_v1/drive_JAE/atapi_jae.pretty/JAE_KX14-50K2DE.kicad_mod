@@ -556,4 +556,15 @@
 		(uuid "dda534d3-fb09-43c3-b026-23e7fd8253a5")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../drive.3dshapes/JAE_KX14-50K2DE.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

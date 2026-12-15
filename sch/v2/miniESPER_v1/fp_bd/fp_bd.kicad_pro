@@ -544,9 +544,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/keypad/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "fp_bd.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
