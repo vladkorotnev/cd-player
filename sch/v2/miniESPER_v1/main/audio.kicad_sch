@@ -12383,7 +12383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "iobd:RK10J12R0A0B"
+		(property "Footprint" "iobd:RK10J12R0A0B_RK10J12E002L"
 			(at 294.64 39.37 0)
 			(hide yes)
 			(show_name no)

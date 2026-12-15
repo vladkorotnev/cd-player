@@ -546,7 +546,7 @@
       "netlist": "",
       "plot": "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/keypad/",
       "specctra_dsn": "",
-      "step": "fp_bd.stl",
+      "step": "fp_bd.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

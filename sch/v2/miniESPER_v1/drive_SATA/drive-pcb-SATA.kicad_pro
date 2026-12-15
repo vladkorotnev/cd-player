@@ -598,7 +598,7 @@
       "netlist": "",
       "plot": "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/sata/",
       "specctra_dsn": "",
-      "step": "../../../../../../.tmpdisk/tmpfs/drive-pcb-SATA.stl",
+      "step": "../../../../../../.tmpdisk/tmpfs/drive-pcb-SATA.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

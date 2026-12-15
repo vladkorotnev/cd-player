@@ -241,4 +241,15 @@
 		(uuid "117525cb-0b15-4305-89d0-b6055454c598")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/iobd.3dshapes/Alps_RK10J12R0A0B.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

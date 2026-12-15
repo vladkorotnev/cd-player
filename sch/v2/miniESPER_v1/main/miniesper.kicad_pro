@@ -564,7 +564,7 @@
       "netlist": "",
       "plot": "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/main/",
       "specctra_dsn": "",
-      "step": "../../../../../../.tmpdisk/tmpfs/miniesper.stl",
+      "step": "../../../../../../.tmpdisk/tmpfs/miniesper.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
