@@ -545,7 +545,7 @@
       "netlist": "",
       "plot": "/Users/akasaka/.tmpdisk/tmpfs/test_gerbers/disp/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "disp_bd.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
